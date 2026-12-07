@@ -1,7 +1,7 @@
 # SYNTHETIC DATA - demonstration only, not Semper Liberi results
-# Intake vs six-month follow-up, same residents. 'S' = suppressed (1-10 people, or would reveal such a count).
+# At intake and six months later, same residents. 'S' = suppressed (1-10 people, or would reveal such a count).
 measure,intake_pct,six_month_pct,better_if
-Employed,22.9,57.9,higher
-Stable housing,23.3,69.9,higher
-"Any substance use, past 30 days",42.5,25.2,lower
-"Arrested, past 30 days",15.8,6.8,lower
+Has a job,22.9,57.9,higher
+Has stable housing,23.3,69.9,higher
+Used alcohol or drugs (prior 30 days),42.5,25.2,lower
+Arrested (prior 30 days),15.8,6.8,lower
