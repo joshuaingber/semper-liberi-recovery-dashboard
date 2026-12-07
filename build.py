@@ -32,7 +32,7 @@ ASSETS = ROOT / "assets"
 DOCS = ROOT / "docs"
 AGG_DIR = ROOT / "pipeline" / "out"
 CONTEXT = ROOT / "data" / "cache" / "context.json"
-TITLE = "Semper Liberi Recovery Village Dashboard (demonstration, synthetic data)"
+TITLE = "TEST SITE: Semper Liberi Recovery Village Dashboard (proof of concept, synthetic data)"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 
@@ -114,7 +114,8 @@ def main():
         shutil.rmtree(DOCS)
     (DOCS / "data").mkdir(parents=True)
     (DOCS / ".nojekyll").write_text("")
-    shutil.copy(ASSETS / "wvu-flying-wv.png", DOCS / "wvu-flying-wv.png")
+    for logo in ("local-knowledge-logo.svg", "local-knowledge-logo-white.svg"):
+        shutil.copy(ASSETS / logo, DOCS / logo)
     for p in AGG_DIR.glob("*.csv"):
         shutil.copy(p, DOCS / "data" / p.name)
     shutil.copy(AGG_DIR / "aggregates.json", DOCS / "data" / "aggregates.json")

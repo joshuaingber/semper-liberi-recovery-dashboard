@@ -10,3 +10,6 @@ real/
 
 # Correspondence stays local
 email/
+
+# Large public-use downloads stay local
+data/raw/

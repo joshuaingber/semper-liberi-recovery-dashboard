@@ -1,7 +1,8 @@
 /* Additions to report.css (copied verbatim from the WV Real Estate Report). */
 
 /* Synthetic-data banner: sticky, on every view */
-.synbar { position:sticky; top:0; z-index:20; background:var(--syn); color:var(--syn-ink); font-size:.88rem; line-height:1.35; padding:.55rem 0; border-bottom:2px solid var(--syn-ink); }
+.synbar { position:sticky; top:0; z-index:20; background:var(--syn); color:var(--syn-ink); font-size:.95rem; line-height:1.35; padding:.7rem 0; border-bottom:3px solid var(--syn-ink); }
+.synbar strong { font-family:var(--display); font-weight:850; font-stretch:110%; font-size:clamp(1.05rem,1.8vw,1.3rem); letter-spacing:.01em; }
 .synbar .wrap { display:flex; gap:.8rem; align-items:baseline; flex-wrap:wrap; }
 .synbar b { font-family:var(--mono); letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
 .synbar a { color:var(--syn-ink); font-weight:600; }
@@ -59,3 +60,7 @@
 .dl { font-size:.78rem; }
 @media (max-width: 960px) { .flow { grid-template-columns:repeat(2,minmax(0,1fr)); } .flow li::after { display:none; } }
 @media (max-width: 760px) { .tiles { grid-template-columns:repeat(2,minmax(0,1fr)); } .tiles > div:nth-child(3n) { border-right:1px solid var(--rule); } .tiles > div:nth-child(2n) { border-right:0; } .twocol { grid-template-columns:1fr; } .flow { grid-template-columns:1fr; } }
+
+/* Local Knowledge Consulting footer mark */
+.lkc { display:flex; flex-direction:column; gap:.6rem; padding-bottom:22px; margin-bottom:22px; border-bottom:1px solid var(--rule); }
+.lkc-logo img { display:block; width:min(320px,80vw); height:auto; }

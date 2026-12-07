@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Semper Liberi Recovery Village Dashboard (demonstration, synthetic data)</title>
+<title>TEST SITE: Semper Liberi Recovery Village Dashboard (proof of concept, synthetic data)</title>
 <meta name="description" content="Demonstration recovery-housing outcomes dashboard built on synthetic resident data, with real CDC overdose context.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap">
@@ -239,7 +239,8 @@ footer { margin-top:clamp(48px,7vw,80px); border-top:1px solid var(--rule); padd
 /* Additions to report.css (copied verbatim from the WV Real Estate Report). */
 
 /* Synthetic-data banner: sticky, on every view */
-.synbar { position:sticky; top:0; z-index:20; background:var(--syn); color:var(--syn-ink); font-size:.88rem; line-height:1.35; padding:.55rem 0; border-bottom:2px solid var(--syn-ink); }
+.synbar { position:sticky; top:0; z-index:20; background:var(--syn); color:var(--syn-ink); font-size:.95rem; line-height:1.35; padding:.7rem 0; border-bottom:3px solid var(--syn-ink); }
+.synbar strong { font-family:var(--display); font-weight:850; font-stretch:110%; font-size:clamp(1.05rem,1.8vw,1.3rem); letter-spacing:.01em; }
 .synbar .wrap { display:flex; gap:.8rem; align-items:baseline; flex-wrap:wrap; }
 .synbar b { font-family:var(--mono); letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
 .synbar a { color:var(--syn-ink); font-weight:600; }
@@ -298,24 +299,20 @@ footer { margin-top:clamp(48px,7vw,80px); border-top:1px solid var(--rule); padd
 @media (max-width: 960px) { .flow { grid-template-columns:repeat(2,minmax(0,1fr)); } .flow li::after { display:none; } }
 @media (max-width: 760px) { .tiles { grid-template-columns:repeat(2,minmax(0,1fr)); } .tiles > div:nth-child(3n) { border-right:1px solid var(--rule); } .tiles > div:nth-child(2n) { border-right:0; } .twocol { grid-template-columns:1fr; } .flow { grid-template-columns:1fr; } }
 
+/* Local Knowledge Consulting footer mark */
+.lkc { display:flex; flex-direction:column; gap:.6rem; padding-bottom:22px; margin-bottom:22px; border-bottom:1px solid var(--rule); }
+.lkc-logo img { display:block; width:min(320px,80vw); height:auto; }
+
 </style>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
-<div class="synbar" role="note" aria-label="Synthetic data notice">
-  <div class="wrap"><b>Synthetic data</b><span>Resident figures are computer-generated, not Semper Liberi results. Overdose data is real. <a href="#privacy">How real data would flow</a></span></div>
+<div class="synbar" role="note" aria-label="Test site notice">
+  <div class="wrap"><strong>This is a temporary test site to show proof of concept. All resident data is synthetic.</strong><span>Overdose context data is real (CDC).</span></div>
 </div>
 <header class="mast">
-  <div class="brandbar wrap">
-    <a class="brandbar-logo" href="https://business.wvu.edu/" rel="noopener">
-      <img src="wvu-flying-wv.png" alt="West Virginia University Flying WV"
-           onerror="this.style.display='none';this.nextElementSibling.hidden=false">
-      <span class="brandbar-wordmark" hidden aria-hidden="true"><b>WVU</b> John Chambers College of Business and Economics</span>
-    </a>
-    <p class="brandbar-attr">A demonstration prepared by <strong>Joshua Ingber</strong>, <strong>John Chambers College of Business and Economics</strong>, West Virginia University, for discussion with Semper Liberi.</p>
-  </div>
   <div class="wrap">
-    <p class="eyebrow"><span>Recovery housing outcomes</span><span>Berkeley County, WV</span><span>Demo build</span></p>
+    <p class="eyebrow"><span>Recovery housing outcomes</span><span>Berkeley County, WV</span><span>Test site</span></p>
     <div class="mast-grid">
       <div>
         <h1>Semper Liberi <em>Recovery Village</em> Dashboard</h1>
@@ -422,51 +419,23 @@ footer { margin-top:clamp(48px,7vw,80px); border-top:1px solid var(--rule); padd
     </div>
   </section>
 
-  <section aria-labelledby="privacy">
-    <div class="sec-head">
-      <p class="eyebrow">Privacy by design</p>
-      <h2 id="privacy">How real data would reach this page</h2>
-      <p>Behave Health has no public API, but it can export reports to CSV on a schedule. That export is the link. Record-level data never leaves Semper Liberi.</p>
-    </div>
-    <ol class="flow">
-      <li class="private"><span class="where">Semper Liberi computer</span><b>1. Behave Health export</b>Staff save a scheduled Live Report as CSV. Names, birth dates and exact dates stay on this machine.</li>
-      <li class="private"><span class="where">Semper Liberi computer</span><b>2. Local aggregation</b>A short Python script, with no internet connection, counts, computes rates, and hides any count from 1 to 10.</li>
-      <li class="private"><span class="where">Semper Liberi staff</span><b>3. Review and send</b>Staff open about a dozen small tables. No row describes a person. They send only that folder.</li>
-      <li><span class="where">Public</span><b>4. Dashboard</b>The build turns the tables into this page. Funders see totals and rates, never records.</li>
-    </ol>
-    <div class="twocol">
-      <div class="panel"><h3>Suppression rules applied to every table</h3><ul>
-        <li>No count from 1 to 10 is published. Zero may be shown. This is the <a href="https://www.hhs.gov/guidance/document/cms-cell-suppression-policy">CMS cell-size rule</a>.</li>
-        <li>A rate is hidden when its numerator, or the people it leaves out, number 1 to 10, or when it rests on fewer than 11 people.</li>
-        <li>When a table shows totals and one cell is hidden, a second cell is hidden too, so nobody can recover the first by subtraction.</li>
-        <li>Dates are reduced to month or quarter. Age is reduced to 10-year bands.</li>
-        <li>The script checks its own output and refuses to write if a small count survives.</li></ul></div>
-      <div class="panel"><h3>Before real data flows</h3><ol>
-        <li>Counsel confirms whether Semper Liberi records fall under HIPAA, <a href="https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2">42 CFR Part 2</a>, or both. Records received from a Part 2 treatment program can carry Part 2 limits either way.</li>
-        <li>Aggregates are checked against the <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html">HIPAA de-identification standard</a>, which the 2024 Part 2 rule adopts.</li>
-        <li>A short agreement with the funder sets what gets published and how often.</li>
-        <li>If anyone outside Semper Liberi ever needs record-level data, sign a BAA or qualified service organization agreement first. This design avoids that need.</li>
-        <li>Review Behave Health's terms on how the vendor may use customer data.</li></ol></div>
-    </div>
-  </section>
-
-  <section aria-labelledby="dl-h">
-    <div class="sec-head">
-      <p class="eyebrow">Downloads</p>
-      <h2 id="dl-h">Every table on this page</h2>
-      <p>The same aggregate files the script produces. A grant report can cite them directly.</p>
-    </div>
-    <div class="panel"><ul id="downloads" class="dl"></ul></div>
-  </section>
-
   <footer>
+    <div class="lkc">
+      <p class="eyebrow">Prepared by</p>
+      <a href="https://github.com/joshuaingber/semper-liberi-recovery-dashboard" class="lkc-logo">
+        <picture>
+          <source srcset="local-knowledge-logo-white.svg" media="(prefers-color-scheme: dark)">
+          <img src="local-knowledge-logo.svg" alt="Local Knowledge Consulting" width="320" height="43">
+        </picture>
+      </a>
+    </div>
     <div class="foot">
-      <div><h3>About</h3><p>A demonstration dashboard for Semper Liberi's Recovery Village in Berkeley County, West Virginia, built in the style of the <a href="https://joshuaingber.github.io/wv-real-estate-report/">West Virginia Real Estate Report</a>. Not affiliated with or endorsed by Behave Health.</p></div>
+      <div><h3>About</h3><p>A temporary proof-of-concept dashboard for Semper Liberi's Recovery Village in Berkeley County, West Virginia. Resident figures are synthetic. Not affiliated with or endorsed by Behave Health.</p></div>
       <div><h3>Data</h3><ul>
-        <li>Resident records: <strong>synthetic</strong>, generated by <code>synthetic/generate_residents.py</code></li>
+        <li>Resident records: <strong>synthetic</strong></li>
         <li><a href="https://data.cdc.gov/NCHS/VSRR-Provisional-County-Level-Drug-Overdose-Death-Counts/gb4e-yj24">CDC NCHS VSRR county</a> and <a href="https://data.cdc.gov/NCHS/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a">state</a> overdose counts</li>
         <li><a href="https://www.census.gov/programs-surveys/popest.html">Census population estimates</a>, Vintage 2025</li></ul></div>
-      <div><h3>Method</h3><p>Code and suppression rules are open at <a href="https://github.com/joshuaingber/semper-liberi-recovery-dashboard">GitHub</a>. Hidden values are shown as hidden, never filled. Accessibility target: WCAG 2.1 AA.</p></div>
+      <div><h3>Method</h3><p>Counts from 1 to 10 are hidden, never filled. Code at <a href="https://github.com/joshuaingber/semper-liberi-recovery-dashboard">GitHub</a>. Accessibility target: WCAG 2.1 AA.</p></div>
     </div>
   </footer>
 </main>
@@ -732,11 +701,6 @@ footer { margin-top:clamp(48px,7vw,80px); border-top:1px solid var(--rule); padd
       rows: c.months.map((m, i) => [m].concat(c.trend.map((s) => (isNum(s.vals[i]) ? +s.vals[i].toFixed(1) : s.vals[i] === S ? S : '—')))) });
   })();
 
-  // ── Downloads ─────────────────────────────────────────────────────────────
-  $('downloads').innerHTML = Object.entries(T).map(([k, t]) => `<li><a href="data/${k}.csv">${esc(t.title)}</a> (CSV)</li>`).join('') +
-    '<li><a href="data/odtrend.csv">Overdose deaths per 100,000 over time, Berkeley, Jefferson and West Virginia</a> (CSV, public data)</li>' +
-    '<li><a href="data/odmap.csv">Overdose deaths per 100,000 by county, latest 12 months</a> (CSV, public data)</li>' +
-    '<li><a href="data/aggregates.json">All resident tables in one file</a> (JSON)</li>';
 })();
 
 </script>

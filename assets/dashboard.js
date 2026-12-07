@@ -257,9 +257,4 @@
       rows: c.months.map((m, i) => [m].concat(c.trend.map((s) => (isNum(s.vals[i]) ? +s.vals[i].toFixed(1) : s.vals[i] === S ? S : '—')))) });
   })();
 
-  // ── Downloads ─────────────────────────────────────────────────────────────
-  $('downloads').innerHTML = Object.entries(T).map(([k, t]) => `<li><a href="data/${k}.csv">${esc(t.title)}</a> (CSV)</li>`).join('') +
-    '<li><a href="data/odtrend.csv">Overdose deaths per 100,000 over time, Berkeley, Jefferson and West Virginia</a> (CSV, public data)</li>' +
-    '<li><a href="data/odmap.csv">Overdose deaths per 100,000 by county, latest 12 months</a> (CSV, public data)</li>' +
-    '<li><a href="data/aggregates.json">All resident tables in one file</a> (JSON)</li>';
 })();

@@ -1,4 +1,4 @@
-# Semper Liberi Recovery Village Dashboard (demonstration)
+# Semper Liberi Recovery Village Dashboard (temporary test site)
 
 **Live page:** https://joshuaingber.github.io/semper-liberi-recovery-dashboard/
 
@@ -23,9 +23,9 @@ The design system and layout follow the
 | Outcomes | Intake vs. six-month items on the SAMHSA GPRA domains; employment over the stay; discharge type by year; drug screens by quarter | Synthetic |
 | Who it serves | County of origin map, referral source, age, census vs. beds, graduation by MOUD status | Synthetic |
 | Community context | Overdose deaths per 100,000 by WV county; trend for Berkeley, Jefferson and West Virginia | Real: CDC NCHS, Census |
-| Privacy by design | The data flow, suppression rules, and a pre-launch checklist | |
 
-Every chart has a data table and a CSV download.
+Every chart has a data table and a CSV download. The page is a temporary proof of
+concept, prepared by Local Knowledge Consulting.
 
 ## How real data would flow
 
@@ -96,5 +96,6 @@ GitHub Pages from `main`, folder `/docs`.
 
 ## License
 
-MIT for the code. Public data keeps its own terms. Not affiliated with or
+MIT for the code. Public data keeps its own terms. The Local Knowledge
+Consulting logo is not covered by the MIT license. Not affiliated with or
 endorsed by Behave Health.
