@@ -191,16 +191,18 @@ def build(res: list[dict], tests: list[dict], cfg: dict, as_of: date) -> dict:
 
     # GPRA-style intake vs 6-month follow-up (paired)
     fu = [r for r in res if r["gpra_6mo_completed"] == "Y"]
-    items = [("Employed", "employed", True), ("Stable housing", "stable_housing", True),
-             ("Any substance use, past 30 days", "any_use_30d", False),
-             ("Arrested, past 30 days", "arrested_30d", False)]
+    # Plain-language labels: the use and arrest items ask about the 30 days before
+    # each interview (intake, then six months later).
+    items = [("Has a job", "employed", True), ("Has stable housing", "stable_housing", True),
+             ("Used alcohol or drugs (prior 30 days)", "any_use_30d", False),
+             ("Arrested (prior 30 days)", "arrested_30d", False)]
     rows = []
     for label, key, up in items:
         a = sum(r[f"gpra_intake_{key}"] == "Y" for r in fu)
         b = sum(r[f"gpra_6mo_{key}"] == "Y" for r in fu)
         rows.append([label, sp.rate(a, len(fu)), sp.rate(b, len(fu)), "higher" if up else "lower"])
     due = [r for r in res if r["gpra_6mo_completed"] in ("Y", "N")]
-    T["gpra"] = tbl("Intake vs six-month follow-up, same residents",
+    T["gpra"] = tbl("At intake and six months later, same residents",
                     ["measure", "intake_pct", "six_month_pct", "better_if"], rows,
                     note=f"{sp.count(len(fu))} residents completed a six-month follow-up "
                          f"({sp.rate(len(fu), len(due))}% of those due). Includes people who had left.")

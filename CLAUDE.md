@@ -1,7 +1,8 @@
 # CLAUDE.md: Semper Liberi Recovery Village Dashboard
 
 Demo funder dashboard for a recovery residence whose records live in Behave
-Health. Design system cloned from `wv-real-estate-report`.
+Health. Local Knowledge Partners design (Bryan's Dec 2026 redesign). The earlier
+WV-Real-Estate-Report look is tagged `v1-original-design`.
 
 ## Hard rules
 
@@ -21,8 +22,10 @@ Health. Design system cloned from `wv-real-estate-report`.
 - `pipeline/config.json`: beds, phases, discharge groups (placeholders).
 - `data/fetch_context.py`: real CDC NCHS overdose + Census population → `data/cache/context.json`.
 - `build.py`: aggregates + context + geometry → `docs/index.html` (one payload `D`, inline SVG).
-- `assets/report.css` is verbatim from the WV report. Additions go in `assets/dashboard.css`.
+- `assets/dashboard.css` is the whole stylesheet; tokens are in `data/constants.py`.
   Markup is `assets/body.html`. Charts are `assets/dashboard.js`.
+- Color roles: yellow `--syn` means synthetic only; orange `--mf` and the `--r` ramp mean
+  real public data only. Resident series use blue, violet, light blue and red. No green.
 
 ## Checks
 

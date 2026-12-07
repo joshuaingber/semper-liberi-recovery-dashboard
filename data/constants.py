@@ -58,39 +58,39 @@ SOURCES = {
                "https://www.census.gov/programs-surveys/popest.html"),
 }
 
-GOOGLE_FONTS_IMPORT = (
-    '<link rel="preconnect" href="https://fonts.googleapis.com">'
-    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?'
-    "family=Archivo:wdth,wght@62..125,400..900&"
-    "family=IBM+Plex+Mono:wght@400;500&"
-    'family=Public+Sans:ital,wght@0,400..700;1,400&display=swap">'
+FONTS_IMPORT = (
+    '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/besley@5/index.css">'
+    '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/atkinson-hyperlegible-next@5/index.css">'
 )
 
-# Verbatim from the WV Real Estate Report (data/constants.py), plus two roles:
-# --syn (synthetic-data banner fill) and --c2/--c3 (extra categorical series).
+# Local Knowledge Partners brand tokens (design pass by Bryan Cutsinger, Dec 2026).
+# Roles: --syn yellow means "synthetic" and nothing else. --mf orange and the --r ramp
+# mean "real public data" (the CDC section) and nothing else. Resident series use
+# blue (--sf), violet (--c2), light blue (--c6) and red (--c3): no green.
 CSS_TOKENS_LIGHT = """\
-  --ground:#F3F5F8; --surface:#FFFFFF; --ink:#12213A; --ink-2:#34425A; --muted:#55617A;
-  --rule:#D6DDE6; --rule-strong:#8E99AB;
-  --heading:#002855; --link:#002855; --gold:#EEAA00; --gold-text:#7F6310;
-  --neg:#8D4638; --pos:#1F6F3F; --focus:#002855;
-  --band:#002855; --band-ink:#FFFFFF; --band-muted:#B8C7DB; --band-line:#2B4C77; --band-shape:#0D3A6B; --band-tick:#9FB4CF;
-  --line:#002855; --area:rgba(0,40,85,.08); --sf:#002855; --mf:#EEAA00; --hatch:#A9B4C3; --hatch-bg:#EEF1F5;
-  --c2:#0062A3; --c3:#8D4638; --c4:#7F6310;
-  --syn:#EEAA00; --syn-ink:#12213A;
-  --sel-halo:#EEAA00; --sel-core:#12213A; --map-edge:#FFFFFF; --tip-bg:#12213A; --tip-ink:#FFFFFF;
-  --s0:#E4EAF1; --s1:#C4D3E4; --s2:#95B3D2; --s3:#6190BF; --s4:#3169A3; --s5:#114782; --s6:#002855;
-  --display:"Archivo","Arial Narrow",Arial,sans-serif;
-  --body:"Public Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;"""
+  --ground:#F4F7FB; --surface:#FFFFFF; --ink:#0A1626; --ink-2:#3A4A5F; --muted:#5C6C81;
+  --rule:#D2DAE5; --rule-strong:#8C9AAE;
+  --heading:#081525; --link:#1F57C7; --focus:#2B6BE6;
+  --line:#2A78D6; --area:rgba(42,120,214,.12); --sf:#1C5CAB; --on-sf:#FFFFFF;
+  --c2:#6250D6; --c2-ink:#4E3CC2; --on-c2:#FFFFFF; --c3:#C0392B; --c6:#9EC5F4; --on-c6:#0A1626;
+  --mf:#EB6834; --on-mf:#0A1626; --c4:#6250D6; --c5:#EB6834;
+  --hatch:#8F9AAB; --hatch-bg:#E9EEF4;
+  --syn:#F2C230; --syn-ink:#0A1626;
+  --sel-core:#081525; --map-edge:#F4F7FB; --loc:#2B6BE6;
+  --s0:#EAF0F7; --s1:#CDE2FB; --s2:#9EC5F4; --s3:#6DA7EC; --s4:#2A78D6; --s5:#1C5CAB; --s6:#0D366B;
+  --r0:#FBEADF; --r1:#F8C5A6; --r2:#F3A67E; --r3:#EE8A58; --r4:#D96B35; --r5:#C2531D; --r6:#8E3A12;
+  --display:"Besley Variable","Besley",Rockwell,"Roboto Slab",Georgia,serif;
+  --body:"Atkinson Hyperlegible Next Variable","Atkinson Hyperlegible Next","Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;"""
 
 CSS_TOKENS_DARK = """\
-  --ground:#07111E; --surface:#0D1B2E; --ink:#E6EBF2; --ink-2:#C3CCD9; --muted:#97A4B7;
-  --rule:#1D2E46; --rule-strong:#56667E;
-  --heading:#E6EBF2; --link:#9CC2EA; --gold-text:#EEAA00; --neg:#E28B77; --pos:#6CC08E; --focus:#EEAA00;
-  --band:#0A2140; --band-ink:#FFFFFF; --band-muted:#A9BAD0; --band-line:#223F66; --band-shape:#14375F; --band-tick:#8FA7C6;
-  --line:#9CC2EA; --area:rgba(156,194,234,.12); --sf:#6E9FD6; --mf:#EEAA00; --hatch:#35465E; --hatch-bg:#0D1B2E;
-  --c2:#5FB0E8; --c3:#E28B77; --c4:#EEAA00;
-  --syn:#EEAA00; --syn-ink:#07111E;
-  --sel-halo:#EEAA00; --sel-core:#FFFFFF; --map-edge:#07111E; --tip-bg:#E6EBF2; --tip-ink:#07111E;
-  --s0:#17294A; --s1:#1F3B63; --s2:#2A5387; --s3:#3C6EA8; --s4:#5A90C8; --s5:#88B4DF; --s6:#C4DCF3;"""
+  --ground:#081525; --surface:#0C1C30; --ink:#E8EEF6; --ink-2:#BAC7D8; --muted:#93A3B8;
+  --rule:#1B3352; --rule-strong:#4A6382;
+  --heading:#FFFFFF; --link:#93C4F6; --focus:#93C4F6;
+  --line:#6DA7EC; --area:rgba(109,167,236,.16); --sf:#6DA7EC; --on-sf:#081525;
+  --c2:#9B8CF0; --c2-ink:#B3A8F5; --on-c2:#081525; --c3:#EF7B6C; --c6:#1A47A6; --on-c6:#FFFFFF;
+  --mf:#F08A5A; --on-mf:#081525; --c4:#9B8CF0; --c5:#F08A5A;
+  --hatch:#5A7192; --hatch-bg:#11253D;
+  --syn:#F2C230; --syn-ink:#0A1626;
+  --sel-core:#FFFFFF; --map-edge:#081525; --loc:#93C4F6;
+  --s0:#11253D; --s1:#E3EDFB; --s2:#BCD6F7; --s3:#8CBAF1; --s4:#4F93E8; --s5:#2868D2; --s6:#1A47A6;
+  --r0:#2A1A14; --r1:#F8C5A6; --r2:#F3A67E; --r3:#EE8A58; --r4:#D96B35; --r5:#C2531D; --r6:#8E3A12;"""

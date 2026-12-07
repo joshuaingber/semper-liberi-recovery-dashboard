@@ -9,8 +9,8 @@ Inputs (no record-level data is read here):
 Output: docs/index.html (one page, inline SVG, no chart library), docs/data/*.csv,
 docs/data/aggregates.json, and the WVU logo.
 
-Design system copied from the WV Real Estate Report: tokens in data/constants.py,
-layout in assets/report.css (verbatim) + assets/dashboard.css (additions).
+Design: Local Knowledge Partners tokens in data/constants.py; the whole stylesheet
+is assets/dashboard.css.
 
 Run:  python build.py
 """
@@ -24,7 +24,7 @@ from datetime import date
 from pathlib import Path
 
 from data.constants import (COUNTIES, CSS_TOKENS_DARK, CSS_TOKENS_LIGHT,
-                            GOOGLE_FONTS_IMPORT, PANHANDLE)
+                            FONTS_IMPORT, PANHANDLE)
 from data.geo import load_wv_geojson, project_counties
 
 ROOT = Path(__file__).resolve().parent
@@ -49,7 +49,8 @@ def month_label(key: str) -> str:
 def token_css() -> str:
     return (":root {\n" + CSS_TOKENS_LIGHT + "\n}\n"
             "@media (prefers-color-scheme: dark) {\n"
-            '  :root:not([data-theme="light"]) {\n' + CSS_TOKENS_DARK + "\n  }\n}\n")
+            '  :root:not([data-theme="light"]) {\n' + CSS_TOKENS_DARK + "\n  }\n}\n"
+            ':root[data-theme="dark"] {\n' + CSS_TOKENS_DARK + "\n}\n")
 
 
 def build_context(ctx: dict) -> tuple[dict, list[list], list[list]]:
@@ -131,9 +132,9 @@ def main():
         f"<title>{html.escape(TITLE)}</title>",
         '<meta name="description" content="Demonstration recovery-housing outcomes dashboard built on synthetic resident data, with real CDC overdose context.">',
         '<meta name="robots" content="noindex">',
-        GOOGLE_FONTS_IMPORT,
-        "<style>", token_css(), (ASSETS / "report.css").read_text(),
-        (ASSETS / "dashboard.css").read_text(), "</style>", "</head>", "<body>",
+        FONTS_IMPORT,
+        "<style>", token_css(), (ASSETS / "dashboard.css").read_text(),
+        "</style>", "</head>", "<body>",
         (ASSETS / "body.html").read_text(),
         "<script>const D=" + json.dumps(D, separators=(",", ":")) + ";</script>",
         "<script>", (ASSETS / "dashboard.js").read_text(), "</script>",

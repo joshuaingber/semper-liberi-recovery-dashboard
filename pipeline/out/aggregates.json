@@ -761,7 +761,7 @@
    "note": ""
   },
   "gpra": {
-   "title": "Intake vs six-month follow-up, same residents",
+   "title": "At intake and six months later, same residents",
    "columns": [
     "measure",
     "intake_pct",
@@ -770,25 +770,25 @@
    ],
    "rows": [
     [
-     "Employed",
+     "Has a job",
      22.9,
      57.9,
      "higher"
     ],
     [
-     "Stable housing",
+     "Has stable housing",
      23.3,
      69.9,
      "higher"
     ],
     [
-     "Any substance use, past 30 days",
+     "Used alcohol or drugs (prior 30 days)",
      42.5,
      25.2,
      "lower"
     ],
     [
-     "Arrested, past 30 days",
+     "Arrested (prior 30 days)",
      15.8,
      6.8,
      "lower"
