@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.pa11yci.runtime.json
+.env
+# Real exports must never be committed. Only synthetic/export/ is tracked.
+*.real.csv
+real/
+
+# Correspondence stays local
+email/

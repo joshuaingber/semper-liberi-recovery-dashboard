@@ -1,0 +1,20 @@
+{
+  "_note": "Facts about the program that are not in the resident records. The provider edits this file. Values below are SYNTHETIC placeholders for the demo.",
+  "program": "Semper Liberi Recovery Village",
+  "bed_schedule": [
+    ["2020-06-01", 8], ["2021-04-01", 16], ["2022-03-01", 24],
+    ["2023-05-01", 32], ["2024-06-01", 40], ["2025-09-01", 48]
+  ],
+  "phases": {
+    "1": "Stabilization",
+    "2": "Employment and responsibility",
+    "3": "Independence"
+  },
+  "graduation_types": ["Graduated: independent housing", "Graduated: Recovery Village lease"],
+  "discharge_groups": {
+    "Graduated": ["Graduated: independent housing", "Graduated: Recovery Village lease"],
+    "Planned move or transfer": ["Moved to other stable housing", "Transferred to higher level of care"],
+    "Left before completion": ["Left before completion"],
+    "Relapse, violation or jail": ["Relapse or rule violation", "Incarcerated"]
+  }
+}

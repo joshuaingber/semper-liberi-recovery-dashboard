@@ -1,0 +1,1149 @@
+{
+ "meta": {
+  "program": "Semper Liberi Recovery Village",
+  "as_of": "2026-11",
+  "synthetic": true,
+  "min_cell": 11,
+  "phases": {
+   "1": "Stabilization",
+   "2": "Employment and responsibility",
+   "3": "Independence"
+  }
+ },
+ "tables": {
+  "kpis": {
+   "title": "Headline measures",
+   "columns": [
+    "measure",
+    "value",
+    "unit",
+    "basis"
+   ],
+   "rows": [
+    [
+     "Residents served since opening",
+     448,
+     "people",
+     "all admissions"
+    ],
+    [
+     "Living in the village now",
+     45,
+     "people",
+     "of 48 beds"
+    ],
+    [
+     "Median length of stay",
+     122,
+     "days",
+     "403 discharges"
+    ],
+    [
+     "Graduated",
+     35.5,
+     "%",
+     "share of all discharges"
+    ],
+    [
+     "Employed at day 90",
+     60.8,
+     "%",
+     "residents still in the village at day 90"
+    ],
+    [
+     "Negative drug screens, past 12 months",
+     95.7,
+     "%",
+     "2340 screens"
+    ]
+   ],
+   "count_cols": [],
+   "note": ""
+  },
+  "census": {
+   "title": "Residents in the village, mid-month",
+   "columns": [
+    "month",
+    "residents",
+    "beds"
+   ],
+   "rows": [
+    [
+     "2020-06",
+     "S",
+     8
+    ],
+    [
+     "2020-07",
+     "S",
+     8
+    ],
+    [
+     "2020-08",
+     "S",
+     8
+    ],
+    [
+     "2020-09",
+     "S",
+     8
+    ],
+    [
+     "2020-10",
+     "S",
+     8
+    ],
+    [
+     "2020-11",
+     "S",
+     8
+    ],
+    [
+     "2020-12",
+     "S",
+     8
+    ],
+    [
+     "2021-01",
+     "S",
+     8
+    ],
+    [
+     "2021-02",
+     "S",
+     8
+    ],
+    [
+     "2021-03",
+     "S",
+     8
+    ],
+    [
+     "2021-04",
+     12,
+     16
+    ],
+    [
+     "2021-05",
+     15,
+     16
+    ],
+    [
+     "2021-06",
+     15,
+     16
+    ],
+    [
+     "2021-07",
+     16,
+     16
+    ],
+    [
+     "2021-08",
+     13,
+     16
+    ],
+    [
+     "2021-09",
+     15,
+     16
+    ],
+    [
+     "2021-10",
+     14,
+     16
+    ],
+    [
+     "2021-11",
+     16,
+     16
+    ],
+    [
+     "2021-12",
+     16,
+     16
+    ],
+    [
+     "2022-01",
+     15,
+     16
+    ],
+    [
+     "2022-02",
+     16,
+     16
+    ],
+    [
+     "2022-03",
+     20,
+     24
+    ],
+    [
+     "2022-04",
+     23,
+     24
+    ],
+    [
+     "2022-05",
+     24,
+     24
+    ],
+    [
+     "2022-06",
+     21,
+     24
+    ],
+    [
+     "2022-07",
+     22,
+     24
+    ],
+    [
+     "2022-08",
+     24,
+     24
+    ],
+    [
+     "2022-09",
+     23,
+     24
+    ],
+    [
+     "2022-10",
+     24,
+     24
+    ],
+    [
+     "2022-11",
+     22,
+     24
+    ],
+    [
+     "2022-12",
+     23,
+     24
+    ],
+    [
+     "2023-01",
+     22,
+     24
+    ],
+    [
+     "2023-02",
+     23,
+     24
+    ],
+    [
+     "2023-03",
+     24,
+     24
+    ],
+    [
+     "2023-04",
+     24,
+     24
+    ],
+    [
+     "2023-05",
+     30,
+     32
+    ],
+    [
+     "2023-06",
+     27,
+     32
+    ],
+    [
+     "2023-07",
+     32,
+     32
+    ],
+    [
+     "2023-08",
+     32,
+     32
+    ],
+    [
+     "2023-09",
+     28,
+     32
+    ],
+    [
+     "2023-10",
+     31,
+     32
+    ],
+    [
+     "2023-11",
+     30,
+     32
+    ],
+    [
+     "2023-12",
+     29,
+     32
+    ],
+    [
+     "2024-01",
+     28,
+     32
+    ],
+    [
+     "2024-02",
+     26,
+     32
+    ],
+    [
+     "2024-03",
+     31,
+     32
+    ],
+    [
+     "2024-04",
+     30,
+     32
+    ],
+    [
+     "2024-05",
+     32,
+     32
+    ],
+    [
+     "2024-06",
+     34,
+     40
+    ],
+    [
+     "2024-07",
+     39,
+     40
+    ],
+    [
+     "2024-08",
+     35,
+     40
+    ],
+    [
+     "2024-09",
+     38,
+     40
+    ],
+    [
+     "2024-10",
+     39,
+     40
+    ],
+    [
+     "2024-11",
+     37,
+     40
+    ],
+    [
+     "2024-12",
+     35,
+     40
+    ],
+    [
+     "2025-01",
+     40,
+     40
+    ],
+    [
+     "2025-02",
+     34,
+     40
+    ],
+    [
+     "2025-03",
+     37,
+     40
+    ],
+    [
+     "2025-04",
+     35,
+     40
+    ],
+    [
+     "2025-05",
+     39,
+     40
+    ],
+    [
+     "2025-06",
+     38,
+     40
+    ],
+    [
+     "2025-07",
+     38,
+     40
+    ],
+    [
+     "2025-08",
+     40,
+     40
+    ],
+    [
+     "2025-09",
+     42,
+     48
+    ],
+    [
+     "2025-10",
+     41,
+     48
+    ],
+    [
+     "2025-11",
+     45,
+     48
+    ],
+    [
+     "2025-12",
+     47,
+     48
+    ],
+    [
+     "2026-01",
+     42,
+     48
+    ],
+    [
+     "2026-02",
+     46,
+     48
+    ],
+    [
+     "2026-03",
+     44,
+     48
+    ],
+    [
+     "2026-04",
+     46,
+     48
+    ],
+    [
+     "2026-05",
+     44,
+     48
+    ],
+    [
+     "2026-06",
+     47,
+     48
+    ],
+    [
+     "2026-07",
+     46,
+     48
+    ],
+    [
+     "2026-08",
+     44,
+     48
+    ],
+    [
+     "2026-09",
+     40,
+     48
+    ],
+    [
+     "2026-10",
+     44,
+     48
+    ],
+    [
+     "2026-11",
+     42,
+     48
+    ]
+   ],
+   "count_cols": [
+    "residents"
+   ],
+   "note": ""
+  },
+  "admissions": {
+   "title": "Admissions by quarter",
+   "columns": [
+    "quarter",
+    "admissions"
+   ],
+   "rows": [
+    [
+     "2020 Q2",
+     "S"
+    ],
+    [
+     "2020 Q3",
+     "S"
+    ],
+    [
+     "2020 Q4",
+     "S"
+    ],
+    [
+     "2021 Q1",
+     "S"
+    ],
+    [
+     "2021 Q2",
+     15
+    ],
+    [
+     "2021 Q3",
+     "S"
+    ],
+    [
+     "2021 Q4",
+     "S"
+    ],
+    [
+     "2022 Q1",
+     16
+    ],
+    [
+     "2022 Q2",
+     13
+    ],
+    [
+     "2022 Q3",
+     "S"
+    ],
+    [
+     "2022 Q4",
+     11
+    ],
+    [
+     "2023 Q1",
+     12
+    ],
+    [
+     "2023 Q2",
+     23
+    ],
+    [
+     "2023 Q3",
+     12
+    ],
+    [
+     "2023 Q4",
+     18
+    ],
+    [
+     "2024 Q1",
+     23
+    ],
+    [
+     "2024 Q2",
+     20
+    ],
+    [
+     "2024 Q3",
+     20
+    ],
+    [
+     "2024 Q4",
+     24
+    ],
+    [
+     "2025 Q1",
+     19
+    ],
+    [
+     "2025 Q2",
+     23
+    ],
+    [
+     "2025 Q3",
+     30
+    ],
+    [
+     "2025 Q4",
+     34
+    ],
+    [
+     "2026 Q1",
+     25
+    ],
+    [
+     "2026 Q2",
+     16
+    ],
+    [
+     "2026 Q3",
+     29
+    ],
+    [
+     "2026 Q4",
+     22
+    ]
+   ],
+   "count_cols": [
+    "admissions"
+   ],
+   "note": ""
+  },
+  "retention": {
+   "title": "Share who had not left before graduating, by day in residence",
+   "columns": [
+    "day",
+    "pct_retained",
+    "at_risk"
+   ],
+   "rows": [
+    [
+     0,
+     100.0,
+     448
+    ],
+    [
+     30,
+     72.7,
+     317
+    ],
+    [
+     60,
+     67.8,
+     288
+    ],
+    [
+     90,
+     59.7,
+     250
+    ],
+    [
+     120,
+     54.4,
+     226
+    ],
+    [
+     180,
+     43.2,
+     172
+    ],
+    [
+     270,
+     38.0,
+     78
+    ],
+    [
+     365,
+     38.0,
+     40
+    ]
+   ],
+   "count_cols": [
+    "at_risk"
+   ],
+   "note": "Kaplan-Meier estimate. Graduation and current residence are censored."
+  },
+  "phases": {
+   "title": "Movement through the phases",
+   "columns": [
+    "phase",
+    "name",
+    "entered",
+    "moved_on",
+    "left",
+    "still_in_phase"
+   ],
+   "rows": [
+    [
+     1,
+     "Stabilization",
+     448,
+     264,
+     163,
+     21
+    ],
+    [
+     2,
+     "Employment and responsibility",
+     264,
+     150,
+     101,
+     13
+    ],
+    [
+     3,
+     "Independence",
+     150,
+     124,
+     15,
+     11
+    ]
+   ],
+   "count_cols": [
+    "entered",
+    "moved_on",
+    "left",
+    "still_in_phase"
+   ],
+   "note": "Moved on from the last phase means graduated."
+  },
+  "discharges": {
+   "title": "How residents left, by year of discharge",
+   "columns": [
+    "year",
+    "Graduated",
+    "Planned move or transfer",
+    "Left before completion",
+    "Relapse, violation or jail",
+    "total"
+   ],
+   "rows": [
+    [
+     2020,
+     "S",
+     "S",
+     "S",
+     "S",
+     "S"
+    ],
+    [
+     2021,
+     "S",
+     "S",
+     "S",
+     "S",
+     27
+    ],
+    [
+     2022,
+     21,
+     "S",
+     11,
+     "S",
+     41
+    ],
+    [
+     2023,
+     20,
+     "S",
+     18,
+     "S",
+     58
+    ],
+    [
+     2024,
+     26,
+     "S",
+     "S",
+     22,
+     78
+    ],
+    [
+     2025,
+     29,
+     "S",
+     37,
+     "S",
+     97
+    ],
+    [
+     2026,
+     38,
+     "S",
+     "S",
+     27,
+     94
+    ]
+   ],
+   "count_cols": [
+    "Graduated",
+    "Planned move or transfer",
+    "Left before completion",
+    "Relapse, violation or jail",
+    "total"
+   ],
+   "note": ""
+  },
+  "gpra": {
+   "title": "Intake vs six-month follow-up, same residents",
+   "columns": [
+    "measure",
+    "intake_pct",
+    "six_month_pct",
+    "better_if"
+   ],
+   "rows": [
+    [
+     "Employed",
+     22.9,
+     57.9,
+     "higher"
+    ],
+    [
+     "Stable housing",
+     23.3,
+     69.9,
+     "higher"
+    ],
+    [
+     "Any substance use, past 30 days",
+     42.5,
+     25.2,
+     "lower"
+    ],
+    [
+     "Arrested, past 30 days",
+     15.8,
+     6.8,
+     "lower"
+    ]
+   ],
+   "count_cols": [],
+   "note": "266 residents completed a six-month follow-up (67.3% of those due). Includes people who had left."
+  },
+  "employment": {
+   "title": "Employed, among residents still in the village at each point",
+   "columns": [
+    "point",
+    "pct_employed",
+    "residents"
+   ],
+   "rows": [
+    [
+     "Intake",
+     21.7,
+     448
+    ],
+    [
+     "Day 30",
+     38.8,
+     317
+    ],
+    [
+     "Day 90",
+     60.8,
+     250
+    ],
+    [
+     "Day 180",
+     80.2,
+     172
+    ]
+   ],
+   "count_cols": [
+    "residents"
+   ],
+   "note": ""
+  },
+  "screens": {
+   "title": "Drug screens by quarter",
+   "columns": [
+    "quarter",
+    "screens",
+    "pct_negative"
+   ],
+   "rows": [
+    [
+     "2020 Q2",
+     26,
+     "S"
+    ],
+    [
+     "2020 Q3",
+     107,
+     "S"
+    ],
+    [
+     "2020 Q4",
+     95,
+     "S"
+    ],
+    [
+     "2021 Q1",
+     100,
+     "S"
+    ],
+    [
+     "2021 Q2",
+     178,
+     "S"
+    ],
+    [
+     "2021 Q3",
+     197,
+     "S"
+    ],
+    [
+     "2021 Q4",
+     190,
+     "S"
+    ],
+    [
+     "2022 Q1",
+     218,
+     "S"
+    ],
+    [
+     "2022 Q2",
+     285,
+     "S"
+    ],
+    [
+     "2022 Q3",
+     307,
+     95.8
+    ],
+    [
+     "2022 Q4",
+     298,
+     96.0
+    ],
+    [
+     "2023 Q1",
+     285,
+     "S"
+    ],
+    [
+     "2023 Q2",
+     342,
+     93.9
+    ],
+    [
+     "2023 Q3",
+     398,
+     96.2
+    ],
+    [
+     "2023 Q4",
+     403,
+     95.0
+    ],
+    [
+     "2024 Q1",
+     374,
+     92.5
+    ],
+    [
+     "2024 Q2",
+     420,
+     95.7
+    ],
+    [
+     "2024 Q3",
+     492,
+     96.3
+    ],
+    [
+     "2024 Q4",
+     488,
+     96.7
+    ],
+    [
+     "2025 Q1",
+     487,
+     94.5
+    ],
+    [
+     "2025 Q2",
+     493,
+     96.3
+    ],
+    [
+     "2025 Q3",
+     501,
+     96.2
+    ],
+    [
+     "2025 Q4",
+     581,
+     95.7
+    ],
+    [
+     "2026 Q1",
+     569,
+     95.3
+    ],
+    [
+     "2026 Q2",
+     604,
+     96.2
+    ],
+    [
+     "2026 Q3",
+     580,
+     96.2
+    ],
+    [
+     "2026 Q4",
+     368,
+     94.0
+    ]
+   ],
+   "count_cols": [],
+   "note": "Screens are tests, not people. The same suppression rule is applied anyway."
+  },
+  "moud": {
+   "title": "Graduation rate by medication for opioid use disorder (MOUD) at admission",
+   "columns": [
+    "group",
+    "pct_graduated",
+    "discharges"
+   ],
+   "rows": [
+    [
+     "On MOUD at admission",
+     34.5,
+     232
+    ],
+    [
+     "Not on MOUD",
+     36.8,
+     171
+    ]
+   ],
+   "count_cols": [
+    "discharges"
+   ],
+   "note": ""
+  },
+  "origin": {
+   "title": "County of origin",
+   "columns": [
+    "fips",
+    "residents"
+   ],
+   "rows": [
+    [
+     "54003",
+     179
+    ],
+    [
+     "54011",
+     "S"
+    ],
+    [
+     "54023",
+     "S"
+    ],
+    [
+     "54027",
+     18
+    ],
+    [
+     "54031",
+     "S"
+    ],
+    [
+     "54033",
+     "S"
+    ],
+    [
+     "54037",
+     54
+    ],
+    [
+     "54039",
+     27
+    ],
+    [
+     "54049",
+     "S"
+    ],
+    [
+     "54057",
+     "S"
+    ],
+    [
+     "54061",
+     14
+    ],
+    [
+     "54065",
+     19
+    ],
+    [
+     "54077",
+     "S"
+    ],
+    [
+     "54081",
+     "S"
+    ],
+    [
+     "54107",
+     "S"
+    ],
+    [
+     "Outside West Virginia",
+     81
+    ]
+   ],
+   "count_cols": [
+    "residents"
+   ],
+   "note": "Counties with no residents are omitted (zero)."
+  },
+  "referral": {
+   "title": "Referral source",
+   "columns": [
+    "source",
+    "residents"
+   ],
+   "rows": [
+    [
+     "Mountaineer Recovery Center",
+     190
+    ],
+    [
+     "Other residential treatment",
+     89
+    ],
+    [
+     "Self or family",
+     62
+    ],
+    [
+     "Drug or treatment court",
+     59
+    ],
+    [
+     "Hospital, ED or detox",
+     48
+    ]
+   ],
+   "count_cols": [
+    "residents"
+   ],
+   "note": ""
+  },
+  "age": {
+   "title": "Age at admission",
+   "columns": [
+    "age",
+    "residents"
+   ],
+   "rows": [
+    [
+     "18-24",
+     23
+    ],
+    [
+     "25-34",
+     174
+    ],
+    [
+     "35-44",
+     135
+    ],
+    [
+     "45-54",
+     91
+    ],
+    [
+     "55+",
+     25
+    ]
+   ],
+   "count_cols": [
+    "residents"
+   ],
+   "note": ""
+  }
+ }
+}

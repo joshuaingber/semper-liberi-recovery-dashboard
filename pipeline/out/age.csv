@@ -1,0 +1,8 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Age at admission. 'S' = suppressed (1-10 people, or would reveal such a count).
+age,residents
+18-24,23
+25-34,174
+35-44,135
+45-54,91
+55+,25

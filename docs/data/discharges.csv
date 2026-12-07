@@ -1,0 +1,10 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# How residents left, by year of discharge. 'S' = suppressed (1-10 people, or would reveal such a count).
+year,Graduated,Planned move or transfer,Left before completion,"Relapse, violation or jail",total
+2020,S,S,S,S,S
+2021,S,S,S,S,27
+2022,21,S,11,S,41
+2023,20,S,18,S,58
+2024,26,S,S,22,78
+2025,29,S,37,S,97
+2026,38,S,S,27,94

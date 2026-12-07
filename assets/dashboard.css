@@ -1,0 +1,61 @@
+/* Additions to report.css (copied verbatim from the WV Real Estate Report). */
+
+/* Synthetic-data banner: sticky, on every view */
+.synbar { position:sticky; top:0; z-index:20; background:var(--syn); color:var(--syn-ink); font-size:.88rem; line-height:1.35; padding:.55rem 0; border-bottom:2px solid var(--syn-ink); }
+.synbar .wrap { display:flex; gap:.8rem; align-items:baseline; flex-wrap:wrap; }
+.synbar b { font-family:var(--mono); letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
+.synbar a { color:var(--syn-ink); font-weight:600; }
+
+.chip { display:inline-block; font-family:var(--mono); font-size:.66rem; letter-spacing:.06em; text-transform:uppercase; padding:.1rem .4rem; border-radius:3px; vertical-align:2px; margin-left:.4rem; font-weight:500; }
+.chip.syn { background:var(--syn); color:#12213A; }
+.chip.pub { background:transparent; color:var(--ink-2); border:1px solid var(--rule-strong); }
+
+/* KPI tiles */
+.tiles { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; margin:0; background:var(--surface); border:1px solid var(--rule); border-radius:6px; overflow:hidden; }
+.tiles > div { padding:1.1rem 1.2rem; border-right:1px solid var(--rule); border-bottom:1px solid var(--rule); min-width:0; }
+.tiles > div:nth-child(3n) { border-right:0; }
+.tiles dt { font-size:.75rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+.tiles dd { margin:.35rem 0 0; font-family:var(--display); font-weight:800; font-stretch:110%; font-size:clamp(1.8rem,3.4vw,2.6rem); color:var(--heading); line-height:1; font-variant-numeric:tabular-nums; }
+.tiles dd small { display:block; font-family:var(--mono); font-weight:400; font-size:.72rem; color:var(--muted); margin-top:.45rem; letter-spacing:0; font-stretch:100%; }
+
+.sup { color:var(--muted); font-family:var(--mono); font-size:.8rem; }
+.hatchfill { background:repeating-linear-gradient(135deg,var(--hatch) 0 1.5px,var(--hatch-bg) 1.5px 5px) !important; }
+.plot .ln2 { fill:none; stroke:var(--c2); stroke-width:2.2; }
+.plot .ln3 { fill:none; stroke:var(--c3); stroke-width:2.2; }
+.plot .cap { fill:none; stroke:var(--rule-strong); stroke-width:1.5; stroke-dasharray:4 3; }
+.plot .supband { fill:url(#hatchp); opacity:.8; }
+.plot .d0 { fill:var(--surface); stroke:var(--rule-strong); stroke-width:2; }
+.plot .d1 { fill:var(--line); }
+.plot .conn { stroke:var(--rule-strong); stroke-width:3; }
+.plot .rowlab { fill:var(--ink); font-family:var(--body); font-size:13px; }
+
+/* Stacked / funnel rows */
+.srow { display:grid; grid-template-columns:4.2rem minmax(0,1fr) 3.4rem; gap:.7rem; align-items:center; padding:.25rem 0; font-size:.86rem; }
+.srow .btrack { height:18px; }
+.btrack .g1 { background:var(--sf); } .btrack .g2 { background:var(--c2); } .btrack .g3 { background:var(--mf); } .btrack .g4 { background:var(--c3); }
+.funnel .frow { margin-bottom:1rem; }
+.funnel .fhead { display:flex; justify-content:space-between; gap:1rem; font-size:.9rem; margin-bottom:.3rem; flex-wrap:wrap; }
+.funnel .fhead b { font-family:var(--display); color:var(--heading); }
+.funnel .btrack { height:26px; }
+.funnel .btrack i { display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:.75rem; color:#fff; overflow:hidden; }
+.funnel .btrack .g3 { color:#12213A; }
+
+/* Privacy flow */
+.flow { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; list-style:none; padding:0; margin:0; counter-reset:step; }
+.flow li { position:relative; background:var(--surface); border:1px solid var(--rule); border-top:4px solid var(--heading); border-radius:6px; padding:16px; font-size:.9rem; color:var(--ink-2); }
+.flow li.private { border-top-color:var(--gold-text); }
+.flow li b { display:block; font-family:var(--display); font-size:1.05rem; color:var(--heading); margin-bottom:.35rem; }
+.flow li .where { font-family:var(--mono); font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:.5rem; }
+.flow li:not(:last-child)::after { content:"→"; position:absolute; right:-13px; top:50%; transform:translateY(-50%); font-size:1.1rem; color:var(--rule-strong); }
+.twocol { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(14px,2vw,22px); margin-top:clamp(14px,2vw,22px); }
+.panel { background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:18px 20px; font-size:.92rem; }
+.panel h3 { font-size:1.05rem; margin-bottom:.5rem; }
+.panel ul, .panel ol { margin:0; padding-left:1.2rem; } .panel li { margin:.35rem 0; }
+.mapwrap svg { display:block; width:100%; height:auto; }
+.mapwrap .cty { stroke:var(--map-edge); stroke-width:.8; }
+.mapwrap .na { fill:url(#hatchm); }
+.mapwrap .zero { fill:var(--hatch-bg); }
+.mapwrap .hl { fill:none; stroke:var(--sel-core); stroke-width:1.8; pointer-events:none; }
+.dl { font-size:.78rem; }
+@media (max-width: 960px) { .flow { grid-template-columns:repeat(2,minmax(0,1fr)); } .flow li::after { display:none; } }
+@media (max-width: 760px) { .tiles { grid-template-columns:repeat(2,minmax(0,1fr)); } .tiles > div:nth-child(3n) { border-right:1px solid var(--rule); } .tiles > div:nth-child(2n) { border-right:0; } .twocol { grid-template-columns:1fr; } .flow { grid-template-columns:1fr; } }

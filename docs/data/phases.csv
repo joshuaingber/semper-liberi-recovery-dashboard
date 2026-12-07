@@ -1,0 +1,6 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Movement through the phases. 'S' = suppressed (1-10 people, or would reveal such a count).
+phase,name,entered,moved_on,left,still_in_phase
+1,Stabilization,448,264,163,21
+2,Employment and responsibility,264,150,101,13
+3,Independence,150,124,15,11

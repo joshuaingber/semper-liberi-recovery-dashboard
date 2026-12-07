@@ -1,0 +1,9 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Headline measures. 'S' = suppressed (1-10 people, or would reveal such a count).
+measure,value,unit,basis
+Residents served since opening,448,people,all admissions
+Living in the village now,45,people,of 48 beds
+Median length of stay,122,days,403 discharges
+Graduated,35.5,%,share of all discharges
+Employed at day 90,60.8,%,residents still in the village at day 90
+"Negative drug screens, past 12 months",95.7,%,2340 screens

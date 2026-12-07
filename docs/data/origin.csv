@@ -1,0 +1,19 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# County of origin. 'S' = suppressed (1-10 people, or would reveal such a count).
+fips,residents
+54003,179
+54011,S
+54023,S
+54027,18
+54031,S
+54033,S
+54037,54
+54039,27
+54049,S
+54057,S
+54061,14
+54065,19
+54077,S
+54081,S
+54107,S
+Outside West Virginia,81

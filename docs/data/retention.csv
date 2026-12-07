@@ -1,0 +1,11 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Share who had not left before graduating, by day in residence. 'S' = suppressed (1-10 people, or would reveal such a count).
+day,pct_retained,at_risk
+0,100.0,448
+30,72.7,317
+60,67.8,288
+90,59.7,250
+120,54.4,226
+180,43.2,172
+270,38.0,78
+365,38.0,40

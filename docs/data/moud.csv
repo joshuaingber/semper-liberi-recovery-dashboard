@@ -1,0 +1,5 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Graduation rate by medication for opioid use disorder (MOUD) at admission. 'S' = suppressed (1-10 people, or would reveal such a count).
+group,pct_graduated,discharges
+On MOUD at admission,34.5,232
+Not on MOUD,36.8,171

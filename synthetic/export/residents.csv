@@ -1,0 +1,450 @@
+# SYNTHETIC DATA - invented records, not real people, not Semper Liberi results
+resident_id,full_name,date_of_birth,sex,county_of_origin,referral_source,house,admit_date,discharge_date,discharge_type,current_phase,phase2_date,phase3_date,moud_at_admit,employed_intake,employed_day30,employed_day90,employed_day180,meetings_per_week,gpra_intake_any_use_30d,gpra_intake_arrested_30d,gpra_intake_stable_housing,gpra_intake_employed,gpra_6mo_completed,gpra_6mo_any_use_30d,gpra_6mo_arrested_30d,gpra_6mo_stable_housing,gpra_6mo_employed
+R00032,Synthetic Resident 0032,1980-04-23,M,54031,Mountaineer Recovery Center,House A,2020-06-05,2020-12-03,Graduated: independent housing,,2020-08-04,2020-12-02,N,N,Y,Y,Y,6.4,N,N,N,N,Y,N,N,N,Y
+R00057,Synthetic Resident 0057,1981-03-06,M,54065,Mountaineer Recovery Center,House A,2020-06-05,2020-06-17,Left before completion,,,,Y,Y,,,,3.6,N,N,N,Y,N,,,,
+R00069,Synthetic Resident 0069,1985-01-22,F,54081,Mountaineer Recovery Center,House A,2020-06-05,2021-12-17,Graduated: Recovery Village lease,,2020-08-04,2020-12-02,Y,N,Y,Y,Y,5.1,N,N,Y,N,Y,N,N,Y,Y
+R00001,Synthetic Resident 0001,1968-12-03,M,54011,Self or family,House A,2020-06-06,2020-12-07,Moved to other stable housing,,2020-08-05,2020-12-03,Y,N,N,N,N,5.2,Y,N,N,N,N,,,,
+R00019,Synthetic Resident 0019,1980-05-17,M,54003,Self or family,House A,2020-06-06,2020-07-20,Relapse or rule violation,,,,Y,N,Y,,,1.7,N,N,N,N,N,,,,
+R00045,Synthetic Resident 0045,1985-05-31,M,54003,Mountaineer Recovery Center,House A,2020-06-08,2020-10-11,Incarcerated,,2020-08-07,,Y,Y,N,N,,3.2,N,Y,N,Y,Y,Y,N,N,Y
+R00080,Synthetic Resident 0080,1968-07-06,M,54037,Mountaineer Recovery Center,House A,2020-06-08,2020-12-06,Graduated: Recovery Village lease,,2020-08-07,2020-12-05,N,N,Y,Y,N,4.2,N,N,Y,N,Y,N,N,N,N
+R00012,Synthetic Resident 0012,1986-10-01,M,54061,Mountaineer Recovery Center,House A,2020-06-10,2020-06-13,Left before completion,,,,Y,Y,,,,1.9,N,N,N,Y,N,,,,
+R00058,Synthetic Resident 0058,1990-07-11,F,54039,"Hospital, ED or detox",House A,2020-06-20,2021-07-21,Graduated: independent housing,,2020-08-19,2020-12-17,Y,N,N,Y,Y,6.1,Y,N,N,N,Y,Y,N,Y,Y
+R00013,Synthetic Resident 0013,1988-09-09,M,54003,"Hospital, ED or detox",House A,2020-06-30,2020-12-28,Graduated: independent housing,,2020-08-29,2020-12-27,Y,N,Y,Y,Y,4.1,N,N,N,N,Y,N,Y,Y,N
+R00020,Synthetic Resident 0020,1966-06-20,M,OOS-MD,Other residential treatment,House A,2020-07-26,2021-10-09,Graduated: independent housing,,2020-09-24,2021-01-22,Y,N,N,Y,Y,5.1,Y,N,Y,N,Y,N,N,Y,N
+R00046,Synthetic Resident 0046,1988-04-07,M,54039,"Hospital, ED or detox",House A,2020-10-26,2021-02-05,Relapse or rule violation,,2020-12-25,,Y,Y,N,N,,5.1,N,Y,Y,Y,Y,N,N,N,Y
+R00033,Synthetic Resident 0033,1965-08-20,M,54003,Mountaineer Recovery Center,House A,2020-12-06,2022-06-19,Graduated: independent housing,,,,N,Y,N,Y,Y,4.8,Y,N,N,Y,Y,N,N,Y,Y
+R00002,Synthetic Resident 0002,1993-01-15,M,54027,Mountaineer Recovery Center,House A,2020-12-19,2021-02-21,Moved to other stable housing,,2021-02-17,,Y,N,N,,,1.7,N,N,Y,N,N,,,,
+R00081,Synthetic Resident 0081,1992-01-28,F,OOS-PA,Other residential treatment,House A,2020-12-23,2021-01-02,Left before completion,,,,Y,Y,,,,6.3,N,N,Y,Y,Y,N,Y,Y,N
+R00014,Synthetic Resident 0014,1995-10-29,F,54011,Self or family,House A,2021-01-11,2022-06-16,Graduated: independent housing,,2021-03-12,2021-07-10,N,N,N,N,Y,4.2,N,N,N,N,N,,,,
+R00082,Synthetic Resident 0082,1991-04-03,M,54003,Self or family,House A,2021-01-13,2022-01-06,Graduated: Recovery Village lease,,2021-03-14,2021-07-12,N,N,Y,Y,Y,3.7,Y,N,N,N,N,,,,
+R00047,Synthetic Resident 0047,1985-01-22,F,54003,Self or family,House A,2021-02-13,2021-10-28,Graduated: independent housing,,,,Y,N,Y,N,Y,3.4,Y,N,N,N,Y,N,N,Y,N
+R00003,Synthetic Resident 0003,1980-02-14,M,54003,Self or family,House A,2021-03-12,2021-10-28,Graduated: independent housing,,2021-05-11,2021-09-08,N,N,Y,N,Y,5.5,N,Y,N,N,Y,N,N,Y,Y
+R00180,Synthetic Resident 0180,1971-11-29,F,54003,"Hospital, ED or detox",House B,2021-04-06,2022-06-14,Graduated: independent housing,,2021-06-05,2021-10-03,N,N,Y,N,N,1.5,N,N,N,N,N,,,,
+R00116,Synthetic Resident 0116,1980-07-18,M,54033,Other residential treatment,House B,2021-04-11,2021-04-20,Relapse or rule violation,,,,Y,N,,,,6.2,N,N,N,N,Y,N,N,Y,Y
+R00164,Synthetic Resident 0164,1985-07-06,M,OOS-VA,Other residential treatment,House B,2021-04-12,2021-08-06,Relapse or rule violation,,,,N,Y,N,N,,7.9,N,N,Y,Y,Y,Y,Y,N,N
+R00190,Synthetic Resident 0190,1996-12-27,M,54003,"Hospital, ED or detox",House B,2021-04-13,2021-05-27,Relapse or rule violation,,,,N,N,N,,,3.8,Y,N,N,N,N,,,,
+R00093,Synthetic Resident 0093,1984-04-13,F,54027,"Hospital, ED or detox",House B,2021-04-18,2022-06-12,Graduated: Recovery Village lease,,2021-06-17,2021-10-15,N,N,N,Y,Y,4.3,Y,N,N,N,Y,N,N,Y,Y
+R00149,Synthetic Resident 0149,1973-05-17,M,54039,Other residential treatment,House B,2021-04-19,2021-04-29,Transferred to higher level of care,,,,Y,Y,,,,5.9,Y,Y,N,Y,N,,,,
+R00105,Synthetic Resident 0105,1989-08-31,M,54107,Mountaineer Recovery Center,House B,2021-04-20,2022-08-28,Graduated: independent housing,,2021-06-19,2021-10-17,Y,N,Y,N,Y,5.0,N,N,N,N,N,,,,
+R00132,Synthetic Resident 0132,1980-05-26,M,54023,Mountaineer Recovery Center,House B,2021-04-21,2021-04-24,Left before completion,,,,Y,N,,,,2.6,N,N,Y,N,Y,Y,N,Y,N
+R00117,Synthetic Resident 0117,1979-07-17,M,54003,Self or family,House B,2021-05-11,2021-05-18,Left before completion,,,,Y,Y,,,,4.1,Y,N,Y,Y,Y,N,N,N,Y
+R00133,Synthetic Resident 0133,1991-03-16,M,OOS-MD,Mountaineer Recovery Center,House B,2021-05-12,2021-08-11,Moved to other stable housing,,2021-07-11,,Y,Y,N,Y,,7.2,Y,N,N,Y,Y,N,N,Y,Y
+R00150,Synthetic Resident 0150,1983-09-24,F,54003,"Hospital, ED or detox",House B,2021-05-17,2021-06-02,Left before completion,,,,Y,N,,,,1.2,Y,Y,Y,N,Y,N,N,Y,N
+R00118,Synthetic Resident 0118,1982-12-19,M,54003,Drug or treatment court,House B,2021-06-05,2021-12-29,Graduated: Recovery Village lease,,2021-08-04,2021-12-02,N,N,Y,N,Y,4.7,N,N,N,N,Y,N,N,Y,Y
+R00191,Synthetic Resident 0191,1972-11-20,F,54003,Mountaineer Recovery Center,House B,2021-06-06,2021-06-11,Left before completion,,,,Y,Y,,,,6.2,N,N,N,Y,Y,N,N,Y,N
+R00192,Synthetic Resident 0192,1989-11-04,M,54037,Mountaineer Recovery Center,House B,2021-06-14,2021-08-29,Relapse or rule violation,,,,Y,N,N,,,5.6,N,Y,N,N,Y,N,N,Y,Y
+R00151,Synthetic Resident 0151,1959-11-05,M,54003,Mountaineer Recovery Center,House B,2021-06-16,2021-08-30,Moved to other stable housing,,2021-08-15,,Y,Y,Y,,,2.6,N,N,Y,Y,Y,N,N,N,Y
+R00059,Synthetic Resident 0059,1992-10-18,F,54003,Self or family,House A,2021-07-26,2021-08-04,Relapse or rule violation,,,,Y,N,,,,7.5,N,N,N,N,Y,Y,N,N,Y
+R00060,Synthetic Resident 0060,1975-11-24,F,54023,"Hospital, ED or detox",House A,2021-08-22,2021-11-19,Incarcerated,,2021-10-21,,N,N,N,,,3.8,Y,N,N,N,Y,N,Y,Y,Y
+R00134,Synthetic Resident 0134,1987-08-10,M,OOS-VA,Mountaineer Recovery Center,House B,2021-08-24,2022-03-12,Graduated: independent housing,,2021-10-23,,N,N,N,N,N,3.6,N,N,N,N,N,,,,
+R00165,Synthetic Resident 0165,1983-04-04,M,OOS-PA,Self or family,House B,2021-08-26,2021-09-01,Left before completion,,,,Y,N,,,,4.3,Y,N,N,N,N,,,,
+R00166,Synthetic Resident 0166,1984-08-05,M,54065,Drug or treatment court,House B,2021-09-04,2022-05-22,Graduated: Recovery Village lease,,2021-11-03,2022-03-03,N,N,Y,Y,Y,4.5,Y,N,N,N,N,,,,
+R00193,Synthetic Resident 0193,1981-01-18,M,54037,Mountaineer Recovery Center,House B,2021-09-05,2022-03-05,Graduated: independent housing,,2021-11-04,2022-03-04,N,N,Y,Y,Y,4.5,N,N,N,N,Y,N,N,N,Y
+R00152,Synthetic Resident 0152,1988-02-23,M,54037,Other residential treatment,House B,2021-09-18,2021-10-10,Transferred to higher level of care,,,,Y,N,,,,7.1,N,N,N,N,N,,,,
+R00021,Synthetic Resident 0021,1991-03-19,M,54107,Mountaineer Recovery Center,House A,2021-10-20,2022-04-19,Graduated: independent housing,,2021-12-19,2022-04-18,Y,N,N,Y,Y,5.8,N,N,N,N,N,,,,
+R00153,Synthetic Resident 0153,1969-11-22,F,OOS-PA,Other residential treatment,House B,2021-10-22,2021-11-17,Relapse or rule violation,,,,Y,N,,,,4.6,N,N,Y,N,N,,,,
+R00048,Synthetic Resident 0048,1969-01-14,F,54003,Mountaineer Recovery Center,House A,2021-11-12,2021-11-18,Relapse or rule violation,,,,N,N,,,,5.4,N,Y,N,N,N,,,,
+R00004,Synthetic Resident 0004,1970-10-04,F,54065,Mountaineer Recovery Center,House A,2021-11-14,2023-05-19,Graduated: independent housing,,2022-01-13,2022-05-13,Y,N,Y,Y,Y,5.4,N,N,N,N,Y,N,N,Y,Y
+R00154,Synthetic Resident 0154,1983-02-03,M,54037,Mountaineer Recovery Center,House B,2021-12-02,2021-12-18,Left before completion,,,,N,Y,,,,5.0,N,Y,N,Y,N,,,,
+R00049,Synthetic Resident 0049,1976-03-16,M,54065,Mountaineer Recovery Center,House A,2021-12-09,2022-04-30,Moved to other stable housing,,2022-02-07,,Y,N,Y,Y,,2.7,N,N,N,N,N,,,,
+R00061,Synthetic Resident 0061,1993-02-21,M,54003,Self or family,House A,2021-12-09,2022-01-22,Left before completion,,,,Y,N,N,,,7.6,N,N,N,N,N,,,,
+R00119,Synthetic Resident 0119,1991-07-07,M,OOS-VA,Self or family,House B,2022-01-02,2022-07-14,Graduated: independent housing,,2022-03-03,2022-07-01,Y,N,N,Y,Y,6.8,N,N,N,N,Y,N,N,Y,N
+R00070,Synthetic Resident 0070,1972-09-30,M,54037,Drug or treatment court,House A,2022-01-04,2022-05-23,Left before completion,,2022-03-05,,Y,N,N,Y,,6.6,Y,N,N,N,N,,,,
+R00155,Synthetic Resident 0155,1967-02-07,F,54023,Mountaineer Recovery Center,House B,2022-01-08,2022-11-14,Graduated: Recovery Village lease,,,,N,N,N,N,Y,3.8,Y,N,N,N,Y,N,N,Y,N
+R00083,Synthetic Resident 0083,1987-02-01,M,54003,Mountaineer Recovery Center,House A,2022-01-23,2022-11-27,Graduated: independent housing,,2022-03-24,2022-07-22,Y,Y,N,Y,N,4.6,N,N,N,Y,Y,N,N,N,Y
+R00062,Synthetic Resident 0062,1976-05-21,M,54037,Mountaineer Recovery Center,House A,2022-02-04,2022-11-10,Graduated: independent housing,,2022-04-05,2022-08-03,N,N,N,N,N,3.5,Y,N,N,N,Y,N,N,Y,Y
+R00263,Synthetic Resident 0263,1984-12-15,M,54061,Self or family,House C,2022-03-09,2023-06-13,Graduated: independent housing,,2022-05-08,2022-09-05,Y,N,N,N,N,6.3,Y,N,N,N,Y,N,N,Y,Y
+R00288,Synthetic Resident 0288,1980-01-20,M,54061,"Hospital, ED or detox",House C,2022-03-10,2022-06-26,Moved to other stable housing,,2022-05-09,,N,N,N,N,,6.0,Y,N,N,N,Y,Y,N,Y,N
+R00206,Synthetic Resident 0206,1985-04-03,M,54003,"Hospital, ED or detox",House C,2022-03-11,2022-09-08,Graduated: independent housing,,2022-05-10,2022-09-07,Y,Y,N,Y,Y,0.6,N,N,N,Y,N,,,,
+R00220,Synthetic Resident 0220,1988-01-22,F,54003,Mountaineer Recovery Center,House C,2022-03-11,2022-09-18,Graduated: Recovery Village lease,,2022-05-10,2022-09-07,Y,Y,N,Y,Y,3.4,Y,N,N,Y,Y,N,N,Y,N
+R00242,Synthetic Resident 0242,1989-08-18,F,54003,Mountaineer Recovery Center,House C,2022-03-11,2022-07-23,Moved to other stable housing,,2022-05-10,,N,N,Y,N,,3.5,N,N,N,N,N,,,,
+R00272,Synthetic Resident 0272,1971-03-08,M,54003,"Hospital, ED or detox",House C,2022-03-13,2022-03-20,Left before completion,,,,Y,N,,,,4.2,Y,N,N,N,N,,,,
+R00135,Synthetic Resident 0135,1991-07-19,F,54003,Mountaineer Recovery Center,House B,2022-03-17,2022-05-19,Relapse or rule violation,,2022-05-16,,N,N,Y,,,5.0,Y,N,N,N,Y,N,N,Y,N
+R00194,Synthetic Resident 0194,1973-10-05,F,54003,Mountaineer Recovery Center,House B,2022-03-19,2022-05-22,Relapse or rule violation,,2022-05-18,,N,N,N,,,3.8,N,Y,N,N,N,,,,
+R00233,Synthetic Resident 0233,1988-01-26,F,54011,Mountaineer Recovery Center,House C,2022-03-19,2022-03-26,Left before completion,,,,Y,N,,,,3.5,N,N,Y,N,N,,,,
+R00251,Synthetic Resident 0251,1998-06-17,F,OOS-VA,Mountaineer Recovery Center,House C,2022-03-22,2023-03-22,Graduated: independent housing,,2022-05-21,2022-09-18,Y,Y,N,Y,Y,6.0,N,N,N,Y,Y,N,N,Y,Y
+R00273,Synthetic Resident 0273,1968-12-25,M,54003,Drug or treatment court,House C,2022-03-24,2022-04-02,Left before completion,,,,Y,N,,,,4.7,Y,N,N,N,N,,,,
+R00234,Synthetic Resident 0234,1992-10-01,F,54037,Other residential treatment,House C,2022-04-06,2022-11-18,Graduated: independent housing,,2022-06-05,2022-10-03,Y,N,N,Y,Y,4.5,N,N,N,N,Y,N,N,Y,N
+R00274,Synthetic Resident 0274,1987-08-11,M,OOS-MD,Mountaineer Recovery Center,House C,2022-04-21,2022-05-20,Left before completion,,,,N,N,,,,3.9,Y,N,Y,N,N,,,,
+R00022,Synthetic Resident 0022,1967-01-19,F,OOS-MD,Drug or treatment court,House A,2022-05-01,2023-02-27,Graduated: independent housing,,2022-06-30,2022-10-28,Y,N,Y,Y,Y,6.9,N,N,N,N,Y,N,N,Y,N
+R00050,Synthetic Resident 0050,1981-08-08,F,54003,Mountaineer Recovery Center,House A,2022-05-04,2022-11-01,Graduated: independent housing,,2022-07-03,2022-10-31,Y,N,N,Y,Y,5.1,N,N,N,N,Y,Y,N,N,Y
+R00071,Synthetic Resident 0071,1991-07-17,F,OOS-VA,Self or family,House A,2022-05-29,2022-06-08,Transferred to higher level of care,,,,Y,N,,,,5.2,Y,N,N,N,N,,,,
+R00195,Synthetic Resident 0195,1979-09-19,M,54003,Mountaineer Recovery Center,House B,2022-05-31,2022-11-28,Graduated: Recovery Village lease,,2022-07-30,2022-11-27,Y,N,Y,Y,Y,1.2,N,N,N,N,Y,N,N,N,N
+R00136,Synthetic Resident 0136,1975-05-09,M,54033,Drug or treatment court,House B,2022-06-05,2022-11-18,Left before completion,,2022-08-04,,N,N,N,Y,,2.8,Y,N,N,N,Y,N,N,N,Y
+R00167,Synthetic Resident 0167,1984-12-16,F,54003,Self or family,House B,2022-06-06,2022-06-21,Left before completion,,,,N,N,,,,4.2,Y,N,N,N,Y,N,N,Y,N
+R00275,Synthetic Resident 0275,1979-02-14,F,54003,"Hospital, ED or detox",House C,2022-06-09,2022-12-08,Moved to other stable housing,,2022-08-08,2022-12-06,N,N,Y,N,Y,5.4,Y,N,N,N,Y,N,N,Y,Y
+R00094,Synthetic Resident 0094,1970-06-24,F,OOS-MD,Drug or treatment court,House B,2022-06-18,2022-12-16,Graduated: independent housing,,2022-08-17,2022-12-15,Y,N,N,Y,Y,2.1,Y,N,N,N,Y,N,N,N,N
+R00015,Synthetic Resident 0015,1981-08-25,M,54039,Other residential treatment,House A,2022-06-20,2023-10-01,Graduated: independent housing,,2022-08-19,,N,Y,N,N,Y,4.1,Y,N,N,Y,N,,,,
+R00181,Synthetic Resident 0181,1974-01-27,M,54037,Other residential treatment,House B,2022-06-21,2022-06-27,Left before completion,,,,N,N,,,,5.7,N,N,N,N,N,,,,
+R00072,Synthetic Resident 0072,1986-04-04,M,54027,"Hospital, ED or detox",House A,2022-06-28,2022-12-26,Graduated: independent housing,,2022-08-27,,Y,N,N,Y,Y,7.2,Y,N,N,N,Y,N,N,N,Y
+R00289,Synthetic Resident 0289,1989-03-31,M,54031,Mountaineer Recovery Center,House C,2022-07-01,2023-06-14,Graduated: independent housing,,2022-08-30,2022-12-28,N,N,Y,Y,Y,3.8,N,N,N,N,Y,Y,N,Y,N
+R00034,Synthetic Resident 0034,1970-08-01,F,54003,Mountaineer Recovery Center,House A,2022-07-02,2023-01-21,Graduated: independent housing,,2022-08-31,2022-12-29,Y,N,Y,N,Y,3.5,Y,Y,N,N,Y,N,N,Y,N
+R00168,Synthetic Resident 0168,1979-07-06,M,OOS-MD,Drug or treatment court,House B,2022-07-05,2022-07-09,Left before completion,,,,N,N,,,,3.3,Y,N,N,N,N,,,,
+R00182,Synthetic Resident 0182,1986-04-05,F,54003,"Hospital, ED or detox",House B,2022-07-10,2022-11-04,Left before completion,,2022-09-08,,Y,N,Y,Y,,5.4,N,N,N,N,Y,Y,N,N,N
+R00169,Synthetic Resident 0169,1999-11-23,M,OOS-VA,Mountaineer Recovery Center,House B,2022-07-20,2023-01-17,Graduated: independent housing,,2022-09-18,2023-01-16,N,Y,N,Y,Y,4.1,Y,N,N,Y,Y,Y,Y,N,N
+R00120,Synthetic Resident 0120,1988-03-23,F,54037,Self or family,House B,2022-07-21,2023-05-01,Graduated: independent housing,,2022-09-19,2023-01-17,N,Y,Y,Y,Y,6.4,Y,N,N,Y,Y,N,N,Y,N
+R00243,Synthetic Resident 0243,1983-11-26,F,OOS-MD,Other residential treatment,House C,2022-08-07,2023-01-09,Left before completion,,2022-10-06,,N,N,N,Y,,5.8,N,N,N,N,Y,N,N,N,Y
+R00106,Synthetic Resident 0106,1971-04-22,F,OOS-MD,Self or family,House B,2022-09-15,2022-09-28,Relapse or rule violation,,,,Y,N,,,,4.4,Y,N,N,N,Y,N,N,Y,Y
+R00207,Synthetic Resident 0207,1973-12-22,M,54003,Mountaineer Recovery Center,House C,2022-09-18,2023-05-31,Graduated: Recovery Village lease,,2022-11-17,2023-03-17,N,N,Y,N,N,6.1,N,N,N,N,Y,N,N,Y,Y
+R00221,Synthetic Resident 0221,1993-10-15,M,54011,"Hospital, ED or detox",House C,2022-09-26,2023-03-24,Left before completion,,2022-11-25,,N,N,Y,N,,3.7,Y,N,N,N,Y,N,N,Y,Y
+R00107,Synthetic Resident 0107,1983-09-09,M,54003,Self or family,House B,2022-10-14,2023-09-06,Graduated: independent housing,,2022-12-13,2023-04-12,Y,N,Y,N,Y,3.8,Y,Y,Y,N,Y,N,N,Y,N
+R00051,Synthetic Resident 0051,1979-12-24,M,54003,"Hospital, ED or detox",House A,2022-11-09,2023-10-30,Graduated: independent housing,,2023-01-08,2023-05-08,Y,N,Y,N,Y,4.4,Y,N,N,N,Y,Y,N,Y,N
+R00183,Synthetic Resident 0183,1967-09-02,F,54065,"Hospital, ED or detox",House B,2022-11-09,2022-12-23,Transferred to higher level of care,,,,N,N,Y,,,5.4,Y,N,N,N,Y,Y,N,N,N
+R00156,Synthetic Resident 0156,1984-01-27,M,54003,Mountaineer Recovery Center,House B,2022-11-18,2023-11-24,Graduated: Recovery Village lease,,2023-01-17,2023-05-17,N,N,N,Y,Y,3.1,Y,N,N,N,Y,N,N,Y,Y
+R00063,Synthetic Resident 0063,1983-11-04,M,OOS-VA,Drug or treatment court,House A,2022-11-29,2023-06-14,Relapse or rule violation,,2023-01-28,,N,N,N,Y,Y,4.1,Y,N,N,N,Y,N,N,Y,Y
+R00235,Synthetic Resident 0235,1990-06-13,M,54003,Mountaineer Recovery Center,House C,2022-11-30,2024-03-24,Graduated: independent housing,,2023-01-29,2023-05-29,N,N,Y,Y,Y,4.3,Y,N,N,N,N,,,,
+R00084,Synthetic Resident 0084,1999-12-06,F,54003,Other residential treatment,House A,2022-12-03,2023-09-08,Graduated: Recovery Village lease,,2023-02-01,2023-06-01,Y,N,Y,Y,Y,2.6,Y,N,N,N,Y,N,N,Y,Y
+R00137,Synthetic Resident 0137,1975-02-19,M,OOS-MD,Mountaineer Recovery Center,House B,2022-12-07,2023-06-06,Graduated: independent housing,,2023-02-05,2023-06-05,Y,N,Y,Y,Y,6.8,N,N,N,N,Y,N,N,N,N
+R00196,Synthetic Resident 0196,1994-09-27,M,54003,Mountaineer Recovery Center,House B,2022-12-08,2023-06-07,Graduated: Recovery Village lease,,2023-02-06,2023-06-06,N,N,Y,N,Y,2.6,Y,N,Y,N,Y,N,N,Y,N
+R00276,Synthetic Resident 0276,1995-06-10,F,54003,Mountaineer Recovery Center,House C,2022-12-26,2023-01-12,Left before completion,,,,N,N,,,,1.9,Y,N,N,N,Y,N,Y,N,N
+R00095,Synthetic Resident 0095,1993-04-29,M,54037,Other residential treatment,House B,2022-12-30,2023-08-23,Graduated: independent housing,,,,Y,N,N,Y,Y,5.7,N,N,N,N,Y,N,N,Y,Y
+R00073,Synthetic Resident 0073,1989-07-22,M,OOS-MD,Mountaineer Recovery Center,House A,2023-01-08,2023-05-24,Relapse or rule violation,,2023-03-09,,N,N,Y,N,,4.6,N,N,N,N,Y,Y,N,Y,Y
+R00184,Synthetic Resident 0184,1999-03-17,F,OOS-VA,Mountaineer Recovery Center,House B,2023-01-12,2024-01-17,Graduated: independent housing,,2023-03-13,2023-07-11,N,N,N,N,Y,2.2,N,N,N,N,Y,Y,N,N,Y
+R00170,Synthetic Resident 0170,1985-03-06,F,54003,Drug or treatment court,House B,2023-01-20,2023-01-29,Left before completion,,,,Y,Y,,,,4.1,Y,Y,N,Y,N,,,,
+R00277,Synthetic Resident 0277,1984-05-04,F,OOS-MD,Mountaineer Recovery Center,House C,2023-01-25,2023-11-15,Graduated: independent housing,,2023-03-26,2023-07-24,N,N,N,Y,Y,5.4,Y,N,N,N,N,,,,
+R00244,Synthetic Resident 0244,1988-09-30,M,54003,Self or family,House C,2023-01-30,2024-03-07,Graduated: independent housing,,2023-03-31,2023-07-29,Y,N,N,Y,Y,4.0,Y,N,N,N,Y,N,N,Y,Y
+R00171,Synthetic Resident 0171,1976-11-01,M,54039,Drug or treatment court,House B,2023-02-07,2023-02-11,Left before completion,,,,N,N,,,,2.1,N,Y,Y,N,Y,N,N,Y,N
+R00035,Synthetic Resident 0035,1976-02-12,M,54039,Mountaineer Recovery Center,House A,2023-02-11,2023-02-21,Left before completion,,,,N,N,,,,3.2,Y,N,N,N,N,,,,
+R00172,Synthetic Resident 0172,1984-08-21,F,54077,Self or family,House B,2023-02-16,2023-11-05,Graduated: independent housing,,2023-04-17,2023-08-15,Y,N,Y,Y,Y,4.2,Y,N,N,N,N,,,,
+R00023,Synthetic Resident 0023,1984-04-18,M,54003,Other residential treatment,House A,2023-03-02,2023-03-05,Left before completion,,,,N,N,,,,1.1,N,Y,Y,N,Y,Y,N,Y,N
+R00036,Synthetic Resident 0036,1991-04-20,F,54003,Mountaineer Recovery Center,House A,2023-03-07,2024-01-01,Graduated: independent housing,,2023-05-06,2023-09-03,Y,N,N,Y,N,5.0,Y,N,N,N,Y,N,N,Y,Y
+R00024,Synthetic Resident 0024,1963-02-04,F,54003,Drug or treatment court,House A,2023-03-13,2023-09-26,Relapse or rule violation,,2023-05-12,2023-09-09,Y,N,N,Y,Y,8.4,Y,Y,N,N,Y,N,N,Y,Y
+R00222,Synthetic Resident 0222,1992-10-28,F,54037,Mountaineer Recovery Center,House C,2023-03-28,2023-11-23,Graduated: independent housing,,2023-05-27,2023-09-24,N,Y,Y,Y,N,5.2,N,Y,N,Y,Y,N,N,Y,N
+R00252,Synthetic Resident 0252,1992-02-14,M,OOS-MD,Mountaineer Recovery Center,House C,2023-04-01,2023-07-31,Moved to other stable housing,,,,N,N,N,Y,,4.7,N,N,N,N,Y,N,Y,N,N
+R00367,Synthetic Resident 0367,1978-04-01,M,54003,Other residential treatment,House D,2023-05-06,2023-08-04,Relapse or rule violation,,2023-07-05,,N,Y,N,Y,,5.9,Y,Y,N,Y,Y,N,N,N,N
+R00324,Synthetic Resident 0324,1988-03-13,M,54003,"Hospital, ED or detox",House D,2023-05-08,2023-05-14,Relapse or rule violation,,,,N,N,,,,4.9,Y,N,N,N,N,,,,
+R00333,Synthetic Resident 0333,1981-02-09,M,54003,Mountaineer Recovery Center,House D,2023-05-08,2023-09-18,Left before completion,,2023-07-07,,Y,N,N,Y,,3.2,N,N,N,N,Y,N,N,N,N
+R00359,Synthetic Resident 0359,1977-04-01,F,54011,Self or family,House D,2023-05-09,2024-05-25,Graduated: independent housing,,2023-07-08,2023-11-05,Y,N,N,Y,Y,3.8,Y,N,N,N,Y,N,N,Y,Y
+R00350,Synthetic Resident 0350,1993-07-24,F,54003,Other residential treatment,House D,2023-05-12,2023-07-18,Left before completion,,2023-07-11,,N,N,N,,,1.7,N,N,N,N,Y,N,N,Y,Y
+R00298,Synthetic Resident 0298,1992-07-10,F,54003,"Hospital, ED or detox",House D,2023-05-13,2024-01-28,Graduated: independent housing,,2023-07-12,2023-11-09,N,Y,Y,Y,N,2.8,Y,N,N,Y,Y,N,N,Y,Y
+R00317,Synthetic Resident 0317,1980-01-20,M,54003,Other residential treatment,House D,2023-05-14,2024-11-24,Graduated: independent housing,,2023-07-13,2023-11-10,N,N,N,Y,Y,5.5,N,N,N,N,Y,N,N,Y,Y
+R00308,Synthetic Resident 0308,1988-04-09,M,54039,Other residential treatment,House D,2023-05-15,2023-05-23,Relapse or rule violation,,,,N,Y,,,,3.8,N,N,N,Y,N,,,,
+R00121,Synthetic Resident 0121,1969-07-05,F,OOS-VA,"Hospital, ED or detox",House B,2023-05-22,2023-06-10,Left before completion,,,,N,N,,,,4.7,Y,N,Y,N,N,,,,
+R00074,Synthetic Resident 0074,1997-05-25,M,54057,Other residential treatment,House A,2023-05-30,2024-02-06,Graduated: independent housing,,,,N,N,N,N,Y,7.2,N,Y,N,N,Y,N,N,Y,Y
+R00325,Synthetic Resident 0325,1996-11-28,F,54039,Other residential treatment,House D,2023-05-30,2023-06-08,Relapse or rule violation,,,,Y,N,,,,3.7,Y,Y,N,N,N,,,,
+R00005,Synthetic Resident 0005,1996-05-10,M,54037,Other residential treatment,House A,2023-06-04,2023-06-28,Relapse or rule violation,,,,Y,Y,,,,3.1,N,N,N,Y,N,,,,
+R00208,Synthetic Resident 0208,1994-02-25,M,54003,Drug or treatment court,House C,2023-06-07,2023-09-01,Relapse or rule violation,,2023-08-06,,Y,N,N,,,5.2,Y,N,Y,N,Y,Y,N,N,N
+R00309,Synthetic Resident 0309,1982-08-22,M,54027,Mountaineer Recovery Center,House D,2023-06-08,2023-11-18,Relapse or rule violation,,2023-08-07,,Y,N,N,Y,,4.6,N,Y,N,N,Y,N,Y,Y,N
+R00138,Synthetic Resident 0138,1990-08-29,F,54003,Mountaineer Recovery Center,House B,2023-06-10,2023-06-23,Left before completion,,,,N,N,,,,5.3,N,N,N,N,N,,,,
+R00197,Synthetic Resident 0197,1995-01-07,M,54003,Mountaineer Recovery Center,House B,2023-06-15,2024-10-18,Graduated: independent housing,,2023-08-14,2023-12-12,N,Y,N,Y,Y,3.3,N,N,N,Y,Y,N,N,Y,Y
+R00122,Synthetic Resident 0122,1981-04-10,F,54057,Other residential treatment,House B,2023-06-28,2023-09-03,Relapse or rule violation,,2023-08-27,,N,N,Y,,,5.9,Y,Y,N,N,N,,,,
+R00139,Synthetic Resident 0139,1968-10-12,F,54037,Self or family,House B,2023-06-28,2023-08-01,Relapse or rule violation,,,,N,N,N,,,4.6,Y,N,N,N,N,,,,
+R00326,Synthetic Resident 0326,1992-09-18,M,54027,Other residential treatment,House D,2023-06-28,2024-11-30,Graduated: independent housing,,2023-08-27,2023-12-25,N,N,Y,N,Y,4.9,Y,N,N,N,Y,N,N,Y,N
+R00264,Synthetic Resident 0264,1971-09-16,F,54039,Drug or treatment court,House C,2023-06-29,2023-11-28,Relapse or rule violation,,,,N,N,N,Y,,6.1,Y,Y,Y,N,Y,N,N,N,Y
+R00064,Synthetic Resident 0064,1996-03-09,F,54003,Mountaineer Recovery Center,House A,2023-06-30,2024-01-14,Relapse or rule violation,,2023-08-29,2023-12-27,Y,N,Y,N,Y,4.5,N,N,N,N,Y,N,N,N,N
+R00290,Synthetic Resident 0290,1987-09-21,F,54037,Drug or treatment court,House C,2023-06-30,2023-12-29,Left before completion,,2023-08-29,2023-12-27,Y,Y,Y,N,N,5.0,Y,Y,N,Y,Y,N,N,Y,Y
+R00006,Synthetic Resident 0006,1985-11-19,M,54003,Mountaineer Recovery Center,House A,2023-07-12,2024-05-21,Graduated: Recovery Village lease,,2023-09-10,2024-01-08,Y,Y,N,Y,Y,3.7,N,N,N,Y,Y,N,N,Y,N
+R00351,Synthetic Resident 0351,1980-10-07,F,OOS-MD,Mountaineer Recovery Center,House D,2023-07-22,2023-07-31,Left before completion,,,,N,N,,,,5.6,N,N,N,N,Y,N,N,Y,N
+R00352,Synthetic Resident 0352,1980-07-21,M,OOS-MD,"Hospital, ED or detox",House D,2023-08-04,2023-09-28,Moved to other stable housing,,,,Y,N,Y,,,5.0,N,N,Y,N,Y,N,N,Y,N
+R00140,Synthetic Resident 0140,1979-03-31,F,54003,Mountaineer Recovery Center,House B,2023-08-10,2024-02-14,Left before completion,,2023-10-09,2024-02-06,N,N,Y,N,N,3.8,N,Y,N,N,Y,N,N,Y,N
+R00368,Synthetic Resident 0368,1999-06-28,M,54003,Mountaineer Recovery Center,House D,2023-08-10,2024-02-25,Graduated: independent housing,,2023-10-09,2024-02-06,Y,N,Y,Y,Y,1.6,Y,Y,N,N,Y,N,N,Y,Y
+R00253,Synthetic Resident 0253,1994-11-27,M,OOS-MD,Self or family,House C,2023-08-11,2023-12-22,Left before completion,,2023-10-10,,Y,N,N,N,,4.9,Y,N,N,N,Y,N,Y,Y,N
+R00096,Synthetic Resident 0096,1989-07-25,F,54039,Mountaineer Recovery Center,House B,2023-09-01,2023-09-07,Left before completion,,,,Y,N,,,,5.9,N,N,N,N,Y,Y,N,Y,N
+R00209,Synthetic Resident 0209,1973-07-23,M,54027,Self or family,House C,2023-09-05,2023-12-21,Incarcerated,,2023-11-04,,N,N,N,N,,1.7,Y,N,N,N,Y,N,N,Y,Y
+R00097,Synthetic Resident 0097,1967-01-06,F,54003,"Hospital, ED or detox",House B,2023-09-16,2024-02-20,Incarcerated,,2023-11-15,,Y,N,Y,N,,5.5,Y,N,Y,N,Y,N,N,Y,N
+R00123,Synthetic Resident 0123,1998-06-24,M,54031,Other residential treatment,House B,2023-09-20,2023-10-25,Transferred to higher level of care,,,,Y,N,Y,,,4.0,Y,N,N,N,Y,Y,N,N,N
+R00085,Synthetic Resident 0085,1967-04-16,M,54037,Mountaineer Recovery Center,House A,2023-09-24,2024-09-10,Graduated: independent housing,,2023-11-23,2024-03-22,Y,Y,Y,Y,Y,5.9,Y,N,Y,Y,N,,,,
+R00108,Synthetic Resident 0108,1976-12-23,M,54037,Other residential treatment,House B,2023-09-27,2024-01-16,Left before completion,,2023-11-26,,Y,Y,N,Y,,5.3,N,N,Y,Y,Y,N,N,N,N
+R00016,Synthetic Resident 0016,1993-09-28,M,54037,Mountaineer Recovery Center,House A,2023-10-05,2024-10-06,Graduated: independent housing,,2023-12-04,2024-04-02,N,N,N,Y,Y,8.3,N,N,Y,N,Y,N,N,Y,N
+R00334,Synthetic Resident 0334,1972-02-17,M,54037,Self or family,House D,2023-10-05,2023-10-08,Left before completion,,,,Y,Y,,,,5.3,Y,N,N,Y,Y,Y,N,Y,Y
+R00025,Synthetic Resident 0025,1995-02-24,F,54003,Self or family,House A,2023-10-08,2023-10-09,Relapse or rule violation,,,,Y,N,,,,2.1,Y,N,Y,N,N,,,,
+R00026,Synthetic Resident 0026,1967-07-07,F,54003,Drug or treatment court,House A,2023-10-12,2025-02-10,Graduated: independent housing,,2023-12-11,2024-04-09,Y,N,Y,Y,Y,6.0,Y,N,N,N,Y,N,Y,Y,N
+R00335,Synthetic Resident 0335,1995-05-05,M,54039,"Hospital, ED or detox",House D,2023-10-12,2023-10-23,Left before completion,,,,Y,Y,,,,6.2,Y,N,N,Y,N,,,,
+R00353,Synthetic Resident 0353,2003-07-18,M,54003,Other residential treatment,House D,2023-10-16,2024-01-09,Relapse or rule violation,,2023-12-15,,N,N,Y,,,0.1,Y,Y,N,N,Y,Y,N,N,N
+R00124,Synthetic Resident 0124,1999-06-27,F,54037,Other residential treatment,House B,2023-10-30,2024-04-19,Relapse or rule violation,,2023-12-29,,N,Y,N,N,,6.4,N,N,N,Y,Y,N,N,N,Y
+R00336,Synthetic Resident 0336,1990-02-25,M,54003,Other residential treatment,House D,2023-10-30,2023-10-31,Left before completion,,,,Y,N,,,,5.1,N,N,N,N,N,,,,
+R00337,Synthetic Resident 0337,1982-05-20,M,54003,Mountaineer Recovery Center,House D,2023-11-14,2024-04-14,Moved to other stable housing,,2024-01-13,,N,N,N,Y,,3.9,N,Y,N,N,Y,N,Y,Y,Y
+R00052,Synthetic Resident 0052,1994-11-20,M,54003,Mountaineer Recovery Center,House A,2023-11-15,2024-01-21,Left before completion,,2024-01-14,,Y,N,N,,,3.2,N,N,N,N,Y,N,N,Y,Y
+R00173,Synthetic Resident 0173,1993-11-09,M,54039,Other residential treatment,House B,2023-11-25,2024-02-13,Incarcerated,,2024-01-24,,Y,Y,N,,,4.4,N,N,Y,Y,N,,,,
+R00310,Synthetic Resident 0310,1969-06-04,M,54003,Self or family,House D,2023-11-25,2024-06-04,Incarcerated,,2024-01-24,2024-05-23,Y,N,N,Y,N,5.9,N,N,N,N,Y,N,N,Y,N
+R00278,Synthetic Resident 0278,1977-06-09,M,54003,Mountaineer Recovery Center,House C,2023-12-01,2024-01-14,Relapse or rule violation,,,,N,Y,Y,,,3.3,N,Y,Y,Y,Y,N,N,Y,Y
+R00223,Synthetic Resident 0223,1984-01-22,M,OOS-VA,Mountaineer Recovery Center,House C,2023-12-02,2023-12-12,Relapse or rule violation,,,,N,N,,,,7.4,Y,N,N,N,N,,,,
+R00157,Synthetic Resident 0157,1966-12-26,F,54003,Mountaineer Recovery Center,House B,2023-12-04,2023-12-12,Relapse or rule violation,,,,Y,N,,,,5.3,N,Y,N,N,N,,,,
+R00265,Synthetic Resident 0265,2000-07-04,M,OOS-VA,Mountaineer Recovery Center,House C,2023-12-18,2025-02-09,Graduated: independent housing,,2024-02-16,2024-06-15,Y,N,N,Y,Y,5.9,N,Y,N,N,Y,N,N,Y,Y
+R00158,Synthetic Resident 0158,1997-06-18,M,54037,Other residential treatment,House B,2023-12-20,2024-07-06,Graduated: independent housing,,2024-02-18,2024-06-17,N,N,Y,N,Y,6.8,N,N,N,N,Y,N,N,Y,Y
+R00224,Synthetic Resident 0224,1987-10-18,F,54027,Drug or treatment court,House C,2023-12-22,2024-02-06,Relapse or rule violation,,,,N,N,N,,,1.7,N,N,N,N,Y,Y,N,Y,N
+R00210,Synthetic Resident 0210,1977-04-04,M,54003,Mountaineer Recovery Center,House C,2024-01-02,2024-08-23,Graduated: independent housing,,2024-03-02,2024-06-30,Y,N,N,Y,Y,4.4,N,N,Y,N,Y,N,N,Y,Y
+R00291,Synthetic Resident 0291,1989-10-28,M,54003,Drug or treatment court,House C,2024-01-03,2024-02-10,Relapse or rule violation,,,,Y,Y,N,,,5.2,Y,Y,Y,Y,Y,N,N,N,Y
+R00254,Synthetic Resident 0254,1966-10-26,M,54003,Drug or treatment court,House C,2024-01-05,2024-05-16,Left before completion,,2024-03-05,,Y,N,Y,N,,4.8,Y,N,Y,N,Y,Y,N,N,N
+R00037,Synthetic Resident 0037,2003-01-14,M,54003,Mountaineer Recovery Center,House A,2024-01-19,2024-02-09,Relapse or rule violation,,,,N,N,,,,6.3,Y,N,N,N,N,,,,
+R00185,Synthetic Resident 0185,1996-06-04,M,54037,Other residential treatment,House B,2024-01-25,2024-08-10,Graduated: independent housing,,2024-03-25,2024-07-23,N,Y,N,Y,Y,3.3,Y,N,N,Y,Y,N,N,Y,Y
+R00354,Synthetic Resident 0354,1967-04-11,F,54003,Drug or treatment court,House D,2024-01-25,2024-12-12,Graduated: Recovery Village lease,,2024-03-25,2024-07-23,N,N,Y,N,Y,6.6,Y,N,Y,N,N,,,,
+R00065,Synthetic Resident 0065,1979-03-03,M,54057,Other residential treatment,House A,2024-01-29,2024-10-16,Graduated: Recovery Village lease,,2024-03-29,2024-07-27,Y,Y,N,Y,Y,5.0,N,N,N,Y,Y,Y,N,Y,Y
+R00109,Synthetic Resident 0109,1966-02-25,F,54033,Mountaineer Recovery Center,House B,2024-02-03,2024-03-04,Left before completion,,,,Y,N,N,,,4.5,Y,N,N,N,Y,N,N,N,Y
+R00279,Synthetic Resident 0279,1988-10-10,M,OOS-MD,Other residential treatment,House C,2024-02-04,2024-08-18,Left before completion,,2024-04-04,2024-08-02,Y,N,N,N,N,7.5,N,N,N,N,Y,N,N,Y,Y
+R00053,Synthetic Resident 0053,1983-05-03,M,54003,Mountaineer Recovery Center,House A,2024-02-05,2024-08-04,Graduated: independent housing,,2024-04-05,2024-08-03,Y,N,Y,Y,Y,3.5,Y,N,Y,N,Y,Y,N,N,Y
+R00299,Synthetic Resident 0299,1972-03-21,F,OOS-VA,Mountaineer Recovery Center,House D,2024-02-07,2024-03-01,Relapse or rule violation,,,,Y,N,,,,3.7,N,N,N,N,N,,,,
+R00075,Synthetic Resident 0075,1994-04-06,M,54003,Mountaineer Recovery Center,House A,2024-02-16,2024-08-15,Graduated: independent housing,,2024-04-16,2024-08-14,N,N,Y,Y,Y,2.8,Y,N,N,N,Y,N,N,Y,N
+R00292,Synthetic Resident 0292,1974-03-19,M,54003,Mountaineer Recovery Center,House C,2024-02-18,2024-10-16,Graduated: independent housing,,2024-04-18,,Y,N,N,N,Y,5.9,N,N,N,N,N,,,,
+R00225,Synthetic Resident 0225,1996-03-15,M,54003,Self or family,House C,2024-02-19,2024-08-18,Graduated: Recovery Village lease,,,,Y,N,N,Y,N,3.8,N,N,N,N,Y,Y,Y,N,N
+R00038,Synthetic Resident 0038,1967-04-01,F,54039,Mountaineer Recovery Center,House A,2024-02-21,2024-09-02,Left before completion,,2024-04-21,2024-08-19,Y,Y,N,Y,Y,6.4,N,N,Y,Y,Y,N,N,Y,Y
+R00141,Synthetic Resident 0141,1988-09-22,M,54039,Self or family,House B,2024-02-21,2024-04-23,Left before completion,,,,Y,N,N,,,5.4,N,N,Y,N,Y,Y,Y,Y,N
+R00174,Synthetic Resident 0174,1988-05-02,M,54037,Drug or treatment court,House B,2024-03-04,2024-08-27,Moved to other stable housing,,2024-05-03,,Y,N,N,Y,,3.8,Y,N,N,N,Y,N,N,Y,Y
+R00098,Synthetic Resident 0098,1976-02-08,M,OOS-MD,Drug or treatment court,House B,2024-03-06,2024-04-02,Relapse or rule violation,,,,Y,N,,,,5.0,Y,N,N,N,N,,,,
+R00300,Synthetic Resident 0300,1974-12-01,F,54011,Self or family,House D,2024-03-07,2024-09-04,Left before completion,,2024-05-06,2024-09-03,Y,N,Y,N,Y,3.1,Y,N,N,N,Y,N,N,N,Y
+R00369,Synthetic Resident 0369,1990-12-23,M,OOS-PA,Other residential treatment,House D,2024-03-12,2024-12-27,Graduated: independent housing,,,,N,N,Y,N,Y,4.9,N,N,N,N,N,,,,
+R00110,Synthetic Resident 0110,1995-12-02,M,54003,Drug or treatment court,House B,2024-03-13,2024-07-06,Incarcerated,,2024-05-12,,Y,Y,N,Y,,6.5,Y,N,Y,Y,Y,N,N,N,N
+R00236,Synthetic Resident 0236,1990-02-08,M,54107,Other residential treatment,House C,2024-03-28,2025-02-03,Graduated: independent housing,,2024-05-27,2024-09-24,Y,N,N,N,Y,1.5,N,N,N,N,Y,N,N,Y,Y
+R00245,Synthetic Resident 0245,1988-03-24,M,54033,Mountaineer Recovery Center,House C,2024-03-28,2024-06-04,Left before completion,,2024-05-27,,Y,N,N,,,5.7,Y,N,Y,N,Y,N,N,Y,N
+R00338,Synthetic Resident 0338,1976-04-19,M,54065,Mountaineer Recovery Center,House D,2024-04-17,2024-08-08,Left before completion,,2024-06-16,,N,Y,Y,Y,,6.8,N,N,Y,Y,Y,N,N,Y,Y
+R00099,Synthetic Resident 0099,1975-06-23,M,54003,Mountaineer Recovery Center,House B,2024-04-18,2025-04-03,Graduated: independent housing,,2024-06-17,2024-10-15,N,N,N,N,N,6.5,Y,N,Y,N,Y,N,N,Y,Y
+R00142,Synthetic Resident 0142,2000-09-03,F,54057,Other residential treatment,House B,2024-05-05,2025-06-15,Graduated: independent housing,,2024-07-04,2024-11-01,N,N,N,N,Y,3.3,N,N,Y,N,Y,N,N,Y,Y
+R00125,Synthetic Resident 0125,1991-02-27,M,54039,Self or family,House B,2024-05-07,2025-10-09,Graduated: Recovery Village lease,,2024-07-06,2024-11-03,Y,N,N,N,Y,2.9,Y,N,Y,N,Y,N,N,Y,Y
+R00007,Synthetic Resident 0007,2000-04-14,F,OOS-VA,Mountaineer Recovery Center,House A,2024-05-27,2025-12-08,Graduated: Recovery Village lease,,2024-07-26,2024-11-23,Y,N,N,Y,Y,6.0,N,N,N,N,Y,Y,N,Y,Y
+R00255,Synthetic Resident 0255,1997-03-07,F,54027,Other residential treatment,House C,2024-05-29,2024-06-07,Relapse or rule violation,,,,N,N,,,,2.9,N,N,Y,N,N,,,,
+R00360,Synthetic Resident 0360,1972-07-13,M,54003,Mountaineer Recovery Center,House D,2024-05-31,2025-01-17,Graduated: Recovery Village lease,,2024-07-30,2024-11-27,Y,N,N,Y,Y,6.9,N,Y,N,N,Y,N,N,Y,N
+R00246,Synthetic Resident 0246,2001-11-02,F,54003,Other residential treatment,House C,2024-06-07,2024-10-21,Relapse or rule violation,,2024-08-06,,Y,N,N,N,,6.0,N,N,N,N,Y,N,N,N,Y
+R00399,Synthetic Resident 0399,1978-07-21,M,54027,Self or family,House E,2024-06-07,2024-07-21,Relapse or rule violation,,,,Y,N,Y,,,4.4,Y,N,Y,N,N,,,,
+R00311,Synthetic Resident 0311,1997-08-13,M,54003,Mountaineer Recovery Center,House D,2024-06-08,2024-06-15,Relapse or rule violation,,,,N,N,,,,5.7,N,N,N,N,Y,N,N,Y,Y
+R00410,Synthetic Resident 0410,1965-05-02,M,54037,Other residential treatment,House E,2024-06-09,2024-06-20,Left before completion,,,,Y,Y,,,,4.4,Y,N,N,Y,Y,N,N,N,Y
+R00418,Synthetic Resident 0418,1998-02-27,F,OOS-MD,Self or family,House E,2024-06-09,2024-08-18,Moved to other stable housing,,2024-08-08,,Y,N,N,,,4.5,Y,N,N,N,Y,N,N,Y,Y
+R00406,Synthetic Resident 0406,1971-12-13,M,54107,Other residential treatment,House E,2024-06-15,2025-09-26,Graduated: Recovery Village lease,,2024-08-14,2024-12-12,N,N,N,N,Y,4.5,N,Y,N,N,Y,Y,N,Y,Y
+R00375,Synthetic Resident 0375,1988-07-03,M,54037,Other residential treatment,House E,2024-06-17,2024-12-16,Graduated: independent housing,,2024-08-16,2024-12-14,Y,Y,N,N,N,1.8,Y,Y,Y,Y,Y,N,N,Y,Y
+R00312,Synthetic Resident 0312,1981-09-07,M,54003,Mountaineer Recovery Center,House D,2024-06-19,2024-12-17,Graduated: independent housing,,2024-08-18,2024-12-16,N,N,N,N,Y,4.4,N,N,Y,N,Y,Y,N,Y,Y
+R00384,Synthetic Resident 0384,1980-04-18,M,54077,Mountaineer Recovery Center,House E,2024-06-19,2024-11-09,Moved to other stable housing,,,,Y,Y,N,Y,,4.0,N,N,N,Y,Y,N,N,Y,Y
+R00380,Synthetic Resident 0380,1989-07-26,M,54003,"Hospital, ED or detox",House E,2024-06-22,2025-03-06,Graduated: independent housing,,2024-08-21,2024-12-19,N,N,Y,Y,Y,2.1,Y,N,N,N,Y,N,N,Y,N
+R00390,Synthetic Resident 0390,1988-10-14,M,54003,Mountaineer Recovery Center,House E,2024-06-22,2024-11-15,Incarcerated,,2024-08-21,,N,N,Y,Y,,4.0,N,N,Y,N,Y,N,N,Y,Y
+R00411,Synthetic Resident 0411,1994-01-05,M,54003,"Hospital, ED or detox",House E,2024-06-23,2024-10-21,Relapse or rule violation,,2024-08-22,,Y,N,N,Y,,4.7,Y,N,Y,N,Y,N,N,Y,Y
+R00256,Synthetic Resident 0256,1986-08-21,M,54003,Mountaineer Recovery Center,House C,2024-06-28,2024-11-23,Left before completion,,2024-08-27,,Y,N,Y,N,,6.7,N,N,N,N,Y,N,N,Y,Y
+R00111,Synthetic Resident 0111,1986-09-01,F,54003,Drug or treatment court,House B,2024-07-11,2024-08-20,Left before completion,,,,Y,Y,N,,,3.0,Y,N,N,Y,N,,,,
+R00400,Synthetic Resident 0400,2003-03-04,M,54011,Self or family,House E,2024-07-24,2024-07-26,Relapse or rule violation,,,,N,Y,,,,3.3,N,N,N,Y,Y,Y,N,N,N
+R00159,Synthetic Resident 0159,1984-09-19,F,54003,Mountaineer Recovery Center,House B,2024-07-26,2025-10-10,Graduated: Recovery Village lease,,2024-09-24,2025-01-22,Y,N,Y,Y,Y,4.7,Y,Y,Y,N,N,,,,
+R00401,Synthetic Resident 0401,1980-09-27,M,54003,Drug or treatment court,House E,2024-08-16,2025-04-08,Graduated: independent housing,,2024-10-15,2025-02-12,Y,N,N,Y,N,2.5,Y,N,Y,N,N,,,,
+R00076,Synthetic Resident 0076,1991-01-19,F,54037,Drug or treatment court,House A,2024-08-19,2025-01-20,Left before completion,,2024-10-18,,Y,Y,N,N,,5.3,Y,N,Y,Y,Y,Y,N,Y,Y
+R00054,Synthetic Resident 0054,1963-12-10,M,54033,Self or family,House A,2024-08-23,2024-12-01,Incarcerated,,2024-10-22,,N,Y,Y,Y,,5.5,Y,N,N,Y,Y,Y,Y,N,N
+R00226,Synthetic Resident 0226,1977-11-11,M,OOS-VA,Mountaineer Recovery Center,House C,2024-08-23,2025-02-20,Graduated: Recovery Village lease,,2024-10-22,2025-02-19,N,N,Y,Y,N,4.0,N,N,N,N,Y,N,N,Y,N
+R00280,Synthetic Resident 0280,1991-05-08,F,OOS-VA,"Hospital, ED or detox",House C,2024-08-24,2024-08-30,Left before completion,,,,Y,N,,,,6.8,N,N,N,N,Y,N,N,Y,N
+R00339,Synthetic Resident 0339,1996-09-27,M,54107,Other residential treatment,House D,2024-08-26,2024-09-15,Transferred to higher level of care,,,,N,N,,,,5.3,Y,N,N,N,N,,,,
+R00112,Synthetic Resident 0112,1990-05-14,F,54037,"Hospital, ED or detox",House B,2024-08-30,2025-02-06,Moved to other stable housing,,,,N,N,N,Y,,5.6,Y,N,N,N,Y,Y,N,Y,Y
+R00186,Synthetic Resident 0186,1992-12-07,M,54061,"Hospital, ED or detox",House B,2024-08-30,2025-02-27,Graduated: Recovery Village lease,,2024-10-29,2025-02-26,N,Y,N,N,Y,4.4,N,Y,N,Y,Y,Y,N,N,N
+R00175,Synthetic Resident 0175,1982-10-04,M,OOS-VA,Drug or treatment court,House B,2024-09-03,2025-03-16,Incarcerated,,2024-11-02,2025-03-02,N,N,Y,N,Y,2.8,Y,N,N,N,Y,N,N,Y,Y
+R00039,Synthetic Resident 0039,1981-11-17,M,54027,Other residential treatment,House A,2024-09-05,2024-10-01,Left before completion,,,,Y,N,,,,5.2,N,N,Y,N,N,,,,
+R00419,Synthetic Resident 0419,1994-02-26,M,54003,Mountaineer Recovery Center,House E,2024-09-06,2024-09-27,Transferred to higher level of care,,,,N,Y,,,,3.7,N,N,N,Y,Y,N,N,Y,N
+R00281,Synthetic Resident 0281,1992-01-04,M,54107,Mountaineer Recovery Center,House C,2024-09-07,2024-11-30,Moved to other stable housing,,2024-11-06,,N,Y,N,,,5.5,N,Y,N,Y,Y,Y,N,N,N
+R00301,Synthetic Resident 0301,1995-03-19,F,54037,Drug or treatment court,House D,2024-09-08,2024-09-20,Transferred to higher level of care,,,,N,N,,,,4.4,Y,N,N,N,N,,,,
+R00211,Synthetic Resident 0211,1985-12-01,M,54027,Mountaineer Recovery Center,House C,2024-09-09,2024-10-01,Left before completion,,,,Y,N,,,,6.2,N,N,N,N,Y,N,N,N,Y
+R00086,Synthetic Resident 0086,1976-07-29,M,54065,Drug or treatment court,House A,2024-09-19,2025-04-18,Graduated: independent housing,,2024-11-18,2025-03-18,N,N,Y,Y,Y,3.3,Y,N,Y,N,Y,N,N,Y,Y
+R00302,Synthetic Resident 0302,1991-05-17,M,OOS-VA,Self or family,House D,2024-09-27,2024-12-01,Moved to other stable housing,,,,Y,Y,N,,,3.1,Y,N,N,Y,Y,Y,N,N,N
+R00340,Synthetic Resident 0340,1964-04-17,M,OOS-VA,Other residential treatment,House D,2024-09-29,2024-10-21,Left before completion,,,,Y,N,,,,4.7,N,N,N,N,N,,,,
+R00420,Synthetic Resident 0420,1993-08-05,M,54065,Drug or treatment court,House E,2024-10-01,2025-04-01,Left before completion,,2024-11-30,2025-03-30,Y,N,Y,N,Y,5.7,Y,Y,N,N,Y,N,N,Y,N
+R00212,Synthetic Resident 0212,2001-04-15,M,54033,Mountaineer Recovery Center,House C,2024-10-04,2024-12-10,Relapse or rule violation,,2024-12-03,,N,N,Y,,,5.9,Y,N,N,N,Y,Y,N,N,Y
+R00040,Synthetic Resident 0040,1997-06-19,M,OOS-MD,Mountaineer Recovery Center,House A,2024-10-11,2025-05-23,Graduated: independent housing,,2024-12-10,2025-04-09,Y,N,N,Y,Y,5.4,Y,N,N,N,N,,,,
+R00017,Synthetic Resident 0017,1989-06-20,F,54037,Other residential treatment,House A,2024-10-21,2026-02-28,Graduated: Recovery Village lease,,2024-12-20,2025-04-19,N,N,Y,Y,Y,4.9,N,N,N,N,N,,,,
+R00247,Synthetic Resident 0247,1989-06-07,M,54027,Mountaineer Recovery Center,House C,2024-10-25,2025-04-18,Left before completion,,,,Y,N,N,Y,,3.6,N,N,N,N,Y,N,N,N,N
+R00293,Synthetic Resident 0293,1997-11-11,F,54033,Self or family,House C,2024-10-27,2024-10-28,Left before completion,,,,Y,N,,,,6.1,N,Y,N,N,N,,,,
+R00066,Synthetic Resident 0066,1995-02-27,M,54037,Other residential treatment,House A,2024-10-28,2026-01-16,Graduated: Recovery Village lease,,2024-12-27,2025-04-26,N,N,Y,N,Y,4.2,N,N,N,N,Y,N,N,Y,N
+R00198,Synthetic Resident 0198,1983-02-28,M,54049,Other residential treatment,House B,2024-10-28,2025-06-05,Graduated: independent housing,,2024-12-27,2025-04-26,Y,N,N,N,Y,2.8,Y,N,N,N,Y,N,N,Y,Y
+R00341,Synthetic Resident 0341,1976-03-12,M,54003,Drug or treatment court,House D,2024-10-30,2025-04-29,Graduated: independent housing,,2024-12-29,2025-04-28,Y,N,N,Y,Y,3.3,Y,N,N,N,Y,N,N,Y,N
+R00294,Synthetic Resident 0294,1970-06-20,M,54003,Mountaineer Recovery Center,House C,2024-11-05,2024-11-11,Transferred to higher level of care,,,,Y,N,,,,4.4,N,N,N,N,N,,,,
+R00412,Synthetic Resident 0412,1991-02-15,M,54077,Other residential treatment,House E,2024-11-10,2025-09-15,Graduated: independent housing,,2025-01-09,2025-05-09,Y,N,N,Y,Y,3.0,N,N,Y,N,Y,N,N,Y,Y
+R00295,Synthetic Resident 0295,1993-06-05,F,54003,Self or family,House C,2024-11-23,2024-12-09,Left before completion,,,,Y,N,,,,4.7,Y,N,N,N,Y,N,N,Y,N
+R00391,Synthetic Resident 0391,1991-12-06,M,54003,Mountaineer Recovery Center,House E,2024-11-24,2025-03-08,Left before completion,,2025-01-23,,Y,N,Y,Y,,6.2,N,Y,N,N,Y,N,N,N,N
+R00385,Synthetic Resident 0385,1994-12-15,M,OOS-VA,Drug or treatment court,House E,2024-11-27,2025-02-15,Moved to other stable housing,,2025-01-26,,Y,N,N,,,3.3,N,N,Y,N,Y,N,N,N,N
+R00055,Synthetic Resident 0055,1997-09-29,F,54003,Self or family,House A,2024-12-06,2026-04-08,Graduated: independent housing,,2025-02-04,2025-06-04,Y,N,N,N,Y,5.2,N,N,N,N,Y,N,N,Y,Y
+R00282,Synthetic Resident 0282,1996-11-19,M,OOS-MD,"Hospital, ED or detox",House C,2024-12-07,2025-03-04,Relapse or rule violation,,2025-02-05,,Y,Y,Y,,,3.1,Y,N,N,Y,Y,Y,N,Y,N
+R00257,Synthetic Resident 0257,1969-08-04,M,54003,"Hospital, ED or detox",House C,2024-12-09,2025-02-11,Relapse or rule violation,,2025-02-07,,Y,N,N,,,4.1,Y,N,N,N,Y,Y,N,N,Y
+R00318,Synthetic Resident 0318,1980-06-20,F,54077,Self or family,House D,2024-12-13,2025-05-18,Left before completion,,2025-02-11,,Y,N,N,Y,,9.1,N,Y,N,N,Y,Y,N,Y,Y
+R00303,Synthetic Resident 0303,1975-04-19,F,OOS-PA,Mountaineer Recovery Center,House D,2024-12-16,2025-04-06,Left before completion,,2025-02-14,,Y,N,N,Y,,4.8,N,N,N,N,N,,,,
+R00327,Synthetic Resident 0327,1997-01-24,M,OOS-VA,Mountaineer Recovery Center,House D,2024-12-17,2025-03-22,Moved to other stable housing,,2025-02-15,,N,N,N,N,,4.6,N,N,N,N,Y,Y,N,N,N
+R00213,Synthetic Resident 0213,1972-03-07,M,54003,Mountaineer Recovery Center,House C,2024-12-19,2025-09-01,Graduated: Recovery Village lease,,,,N,N,N,Y,N,5.7,N,Y,N,N,N,,,,
+R00376,Synthetic Resident 0376,1975-03-31,M,54003,Mountaineer Recovery Center,House E,2024-12-23,2025-04-04,Left before completion,,2025-02-21,,Y,N,Y,N,,5.2,N,Y,N,N,Y,Y,N,Y,N
+R00296,Synthetic Resident 0296,1989-08-24,F,54023,Drug or treatment court,House C,2024-12-24,2026-01-15,Graduated: Recovery Village lease,,2025-02-22,2025-06-22,Y,N,N,N,N,5.5,Y,Y,N,N,N,,,,
+R00313,Synthetic Resident 0313,1970-08-19,F,54003,Other residential treatment,House D,2024-12-29,2025-06-10,Incarcerated,,2025-02-27,,N,N,N,Y,,5.1,N,N,Y,N,Y,N,N,N,Y
+R00355,Synthetic Resident 0355,1993-04-17,F,54003,Other residential treatment,House D,2025-01-01,2025-10-16,Graduated: Recovery Village lease,,2025-03-02,2025-06-30,Y,Y,N,Y,Y,3.8,Y,N,Y,Y,Y,N,N,Y,Y
+R00370,Synthetic Resident 0370,1995-04-19,F,54037,Drug or treatment court,House D,2025-01-08,2025-05-08,Left before completion,,2025-03-09,,N,N,Y,Y,,3.7,Y,Y,N,N,Y,N,N,Y,N
+R00077,Synthetic Resident 0077,1994-11-15,M,54061,Other residential treatment,House A,2025-02-01,2025-08-18,Graduated: independent housing,,,,N,N,N,Y,Y,5.2,N,N,N,N,Y,Y,N,Y,Y
+R00361,Synthetic Resident 0361,1994-04-13,M,54003,Other residential treatment,House D,2025-02-06,2025-03-22,Relapse or rule violation,,,,Y,N,Y,,,4.0,N,N,N,N,Y,Y,N,N,N
+R00027,Synthetic Resident 0027,1993-02-08,F,54003,Mountaineer Recovery Center,House A,2025-02-16,2025-03-10,Left before completion,,,,N,N,,,,6.3,N,N,N,N,N,,,,
+R00237,Synthetic Resident 0237,1972-07-30,M,54003,Other residential treatment,House C,2025-02-17,2025-08-17,Graduated: Recovery Village lease,,2025-04-18,2025-08-16,Y,Y,N,Y,N,5.1,N,N,Y,Y,Y,N,N,N,N
+R00113,Synthetic Resident 0113,1992-07-08,F,54011,Other residential treatment,House B,2025-02-18,2026-03-24,Graduated: independent housing,,2025-04-19,2025-08-17,N,N,Y,N,Y,4.0,N,N,N,N,Y,N,N,Y,Y
+R00386,Synthetic Resident 0386,1983-06-25,M,54003,Drug or treatment court,House E,2025-02-23,2025-11-02,Graduated: independent housing,,,,Y,N,Y,Y,Y,5.3,Y,N,N,N,Y,N,N,Y,N
+R00266,Synthetic Resident 0266,1993-04-18,M,54003,Mountaineer Recovery Center,House C,2025-02-25,2025-02-28,Left before completion,,,,Y,N,,,,3.7,N,N,N,N,Y,Y,N,Y,N
+R00258,Synthetic Resident 0258,1973-04-15,M,54003,"Hospital, ED or detox",House C,2025-03-01,2025-10-31,Graduated: independent housing,,2025-04-30,2025-08-28,Y,N,N,N,Y,4.6,N,N,Y,N,Y,Y,N,Y,Y
+R00227,Synthetic Resident 0227,1979-12-02,F,OOS-VA,Mountaineer Recovery Center,House C,2025-03-02,2025-08-30,Graduated: independent housing,,2025-05-01,2025-08-29,N,N,N,N,Y,3.2,N,N,N,N,N,,,,
+R00381,Synthetic Resident 0381,1992-09-28,F,54037,Mountaineer Recovery Center,House E,2025-03-09,2025-08-24,Left before completion,,2025-05-08,,N,Y,N,Y,,5.7,N,N,N,Y,Y,N,N,Y,N
+R00267,Synthetic Resident 0267,1992-11-11,F,OOS-MD,"Hospital, ED or detox",House C,2025-03-10,2025-07-09,Left before completion,,,,Y,N,N,Y,,6.1,N,N,N,N,Y,N,N,N,Y
+R00283,Synthetic Resident 0283,1989-01-27,M,54023,Mountaineer Recovery Center,House C,2025-03-10,2025-03-27,Left before completion,,,,Y,N,,,,3.0,Y,Y,N,N,N,,,,
+R00028,Synthetic Resident 0028,1993-11-14,M,54003,Mountaineer Recovery Center,House A,2025-03-19,2025-03-31,Left before completion,,,,N,N,,,,4.0,N,N,N,N,N,,,,
+R00187,Synthetic Resident 0187,1994-08-24,M,54023,Mountaineer Recovery Center,House B,2025-03-19,2025-04-13,Relapse or rule violation,,,,Y,N,,,,5.5,N,N,N,N,N,,,,
+R00176,Synthetic Resident 0176,1984-02-16,F,54065,Self or family,House B,2025-03-21,2025-03-30,Left before completion,,,,N,Y,,,,6.3,Y,N,N,Y,Y,Y,N,N,N
+R00362,Synthetic Resident 0362,1983-02-10,M,54003,Other residential treatment,House D,2025-03-27,2025-09-24,Graduated: independent housing,,2025-05-26,2025-09-23,Y,Y,Y,Y,Y,2.6,N,N,Y,Y,N,,,,
+R00392,Synthetic Resident 0392,1978-06-11,F,54003,Self or family,House E,2025-03-28,2025-04-10,Left before completion,,,,Y,Y,,,,3.2,Y,N,Y,Y,N,,,,
+R00284,Synthetic Resident 0284,1983-09-14,M,54037,Other residential treatment,House C,2025-04-02,2025-10-09,Graduated: Recovery Village lease,,2025-06-01,,Y,N,Y,N,Y,5.4,N,Y,N,N,Y,N,N,Y,Y
+R00421,Synthetic Resident 0421,2002-10-16,F,54003,Other residential treatment,House E,2025-04-06,2026-05-11,Graduated: independent housing,,2025-06-05,2025-10-03,N,N,Y,Y,Y,4.3,N,N,N,N,N,,,,
+R00328,Synthetic Resident 0328,1994-03-08,M,54003,Mountaineer Recovery Center,House D,2025-04-07,2025-07-07,Incarcerated,,2025-06-06,,N,Y,N,N,,2.4,N,N,N,Y,Y,N,N,Y,Y
+R00377,Synthetic Resident 0377,2004-05-01,F,54061,Other residential treatment,House E,2025-04-14,2026-10-26,Graduated: independent housing,,2025-06-13,2025-10-11,Y,N,N,N,Y,5.2,N,N,Y,N,Y,N,N,Y,Y
+R00177,Synthetic Resident 0177,1987-11-16,F,54003,Drug or treatment court,House B,2025-04-15,2025-08-27,Relapse or rule violation,,2025-06-14,,Y,N,Y,N,,2.2,Y,N,Y,N,Y,Y,N,Y,N
+R00402,Synthetic Resident 0402,1988-05-17,F,54003,Other residential treatment,House E,2025-04-15,2025-07-21,Left before completion,,2025-06-14,,N,N,N,Y,,5.2,Y,N,N,N,Y,Y,N,Y,Y
+R00029,Synthetic Resident 0029,1992-05-11,M,54107,"Hospital, ED or detox",House A,2025-04-17,2026-09-21,Graduated: independent housing,,2025-06-16,2025-10-14,Y,N,Y,Y,Y,5.0,Y,N,N,N,N,,,,
+R00100,Synthetic Resident 0100,1989-04-29,F,54003,"Hospital, ED or detox",House B,2025-04-17,2025-10-15,Graduated: Recovery Village lease,,2025-06-16,2025-10-14,Y,N,N,Y,Y,3.2,N,Y,N,N,Y,N,N,N,N
+R00304,Synthetic Resident 0304,1980-09-08,M,54037,Drug or treatment court,House D,2025-04-20,2025-10-09,Moved to other stable housing,,2025-06-19,,N,N,N,N,,3.9,Y,N,N,N,Y,N,N,Y,N
+R00087,Synthetic Resident 0087,1992-11-24,M,54065,"Hospital, ED or detox",House A,2025-04-24,2025-05-03,Relapse or rule violation,,,,Y,Y,,,,7.4,Y,N,Y,Y,N,,,,
+R00393,Synthetic Resident 0393,1984-02-02,M,54037,Mountaineer Recovery Center,House E,2025-04-29,2025-08-28,Left before completion,,2025-06-28,,N,N,Y,Y,,0.2,Y,N,N,N,Y,N,N,Y,Y
+R00248,Synthetic Resident 0248,1969-08-05,M,54003,Self or family,House C,2025-05-01,2025-11-14,Moved to other stable housing,,2025-06-30,,Y,N,Y,N,Y,1.8,Y,N,Y,N,Y,N,N,Y,Y
+R00188,Synthetic Resident 0188,1993-09-11,M,54003,Other residential treatment,House B,2025-05-04,2025-10-14,Left before completion,,2025-07-03,,Y,N,N,N,,5.2,N,N,N,N,Y,Y,N,Y,N
+R00342,Synthetic Resident 0342,1980-11-18,F,54003,Mountaineer Recovery Center,House D,2025-05-05,2025-07-26,Left before completion,,2025-07-04,,N,Y,Y,,,4.5,Y,N,N,Y,N,,,,
+R00371,Synthetic Resident 0371,1986-10-09,M,54077,Drug or treatment court,House D,2025-05-11,2025-05-25,Left before completion,,,,N,N,,,,2.1,Y,N,N,N,N,,,,
+R00088,Synthetic Resident 0088,1996-04-15,M,54027,Other residential treatment,House A,2025-05-21,2025-08-23,Relapse or rule violation,,2025-07-20,,Y,N,N,N,,1.6,N,N,N,N,N,,,,
+R00041,Synthetic Resident 0041,1990-10-16,M,54061,Mountaineer Recovery Center,House A,2025-06-02,2026-02-01,Graduated: independent housing,,2025-08-01,2025-11-29,Y,N,N,Y,Y,6.1,N,N,N,N,Y,N,N,Y,Y
+R00319,Synthetic Resident 0319,1984-09-22,F,54011,Mountaineer Recovery Center,House D,2025-06-07,2025-06-22,Relapse or rule violation,,,,N,N,,,,3.4,N,N,N,N,N,,,,
+R00372,Synthetic Resident 0372,1976-08-12,M,54003,Mountaineer Recovery Center,House D,2025-06-08,2026-07-08,Graduated: Recovery Village lease,,2025-08-07,2025-12-05,N,N,Y,Y,N,3.7,Y,N,N,N,Y,N,N,Y,Y
+R00199,Synthetic Resident 0199,1985-04-27,F,54039,Mountaineer Recovery Center,House B,2025-06-10,2025-11-14,Relapse or rule violation,,2025-08-09,,N,Y,Y,Y,,3.7,N,N,N,Y,Y,N,N,Y,Y
+R00314,Synthetic Resident 0314,1997-04-11,F,54003,Mountaineer Recovery Center,House D,2025-06-20,2026-02-18,Graduated: independent housing,,2025-08-19,,Y,N,N,Y,Y,4.6,N,N,N,N,Y,N,N,Y,Y
+R00143,Synthetic Resident 0143,1997-06-06,M,54003,Mountaineer Recovery Center,House B,2025-06-25,2025-08-02,Relapse or rule violation,,,,Y,N,Y,,,6.6,N,N,N,N,N,,,,
+R00320,Synthetic Resident 0320,1991-08-03,F,54065,Self or family,House D,2025-06-30,2025-07-12,Left before completion,,,,N,N,,,,4.4,Y,Y,N,N,N,,,,
+R00268,Synthetic Resident 0268,1993-10-20,M,OOS-VA,Drug or treatment court,House C,2025-07-15,2026-01-12,Graduated: independent housing,,2025-09-13,2026-01-11,Y,Y,N,Y,N,5.9,Y,Y,N,Y,N,,,,
+R00321,Synthetic Resident 0321,1987-04-14,M,54003,"Hospital, ED or detox",House D,2025-07-22,2026-07-06,Graduated: independent housing,,2025-09-20,2026-01-18,N,N,Y,Y,Y,4.3,Y,N,N,N,Y,N,N,Y,Y
+R00329,Synthetic Resident 0329,1987-07-30,M,OOS-VA,Mountaineer Recovery Center,House D,2025-07-28,2025-11-27,Left before completion,,2025-09-26,,Y,N,N,N,,5.1,N,N,N,N,N,,,,
+R00403,Synthetic Resident 0403,1992-09-13,M,54061,Mountaineer Recovery Center,House E,2025-07-31,2026-02-26,Graduated: independent housing,,2025-09-29,2026-01-27,N,N,N,N,Y,5.7,Y,N,N,N,Y,N,N,Y,Y
+R00343,Synthetic Resident 0343,2002-09-10,F,54003,Mountaineer Recovery Center,House D,2025-08-06,2025-08-18,Left before completion,,,,Y,N,,,,3.0,N,N,N,N,Y,N,N,N,N
+R00144,Synthetic Resident 0144,1990-02-23,F,54003,Self or family,House B,2025-08-14,2025-08-18,Left before completion,,,,Y,N,,,,1.7,N,N,N,N,N,,,,
+R00238,Synthetic Resident 0238,1995-11-09,M,54037,Other residential treatment,House C,2025-08-26,2025-09-10,Relapse or rule violation,,,,N,N,,,,8.4,Y,N,N,N,Y,N,N,Y,N
+R00145,Synthetic Resident 0145,1989-09-23,M,54037,Other residential treatment,House B,2025-08-29,2025-09-05,Relapse or rule violation,,,,Y,N,,,,4.2,N,N,Y,N,N,,,,
+R00089,Synthetic Resident 0089,1992-07-21,M,OOS-VA,Self or family,House A,2025-08-31,2026-02-11,Relapse or rule violation,,2025-10-30,,Y,Y,Y,N,,6.4,N,N,N,Y,Y,N,Y,N,Y
+R00382,Synthetic Resident 0382,1992-11-07,F,OOS-MD,"Hospital, ED or detox",House E,2025-08-31,2026-10-11,Graduated: independent housing,,2025-10-30,2026-02-27,Y,N,N,Y,Y,3.1,N,N,Y,N,N,,,,
+R00344,Synthetic Resident 0344,1995-04-14,F,54077,Self or family,House D,2025-09-01,2025-09-03,Relapse or rule violation,,,,N,N,,,,4.3,Y,N,N,N,Y,N,N,N,Y
+R00078,Synthetic Resident 0078,1993-07-30,F,54003,"Hospital, ED or detox",House A,2025-09-03,2026-08-22,Graduated: independent housing,,2025-11-02,2026-03-02,Y,N,Y,N,Y,5.2,Y,N,N,N,Y,N,N,Y,Y
+R00443,Synthetic Resident 0443,1976-08-12,F,54027,Mountaineer Recovery Center,House F,2025-09-04,2025-11-14,Moved to other stable housing,,2025-11-03,,Y,Y,N,,,5.4,N,N,N,Y,Y,Y,N,N,Y
+R00423,Synthetic Resident 0423,1996-08-13,M,54003,Other residential treatment,House F,2025-09-05,2026-03-27,Graduated: independent housing,,2025-11-04,2026-03-04,Y,Y,N,N,Y,4.0,N,Y,N,Y,Y,N,N,N,Y
+R00441,Synthetic Resident 0441,1970-11-12,M,54065,Other residential treatment,House F,2025-09-06,2026-01-28,Left before completion,,2025-11-05,,Y,N,N,N,,4.0,Y,N,N,N,Y,Y,N,Y,Y
+R00439,Synthetic Resident 0439,1998-02-01,M,54003,Other residential treatment,House F,2025-09-09,2026-07-01,Graduated: independent housing,,2025-11-08,2026-03-08,N,N,N,N,Y,5.5,N,Y,N,N,Y,N,N,Y,Y
+R00178,Synthetic Resident 0178,1975-04-09,F,54003,Mountaineer Recovery Center,House B,2025-09-11,2026-03-11,Graduated: independent housing,,2025-11-10,2026-03-10,N,Y,N,Y,Y,3.3,Y,N,Y,Y,N,,,,
+R00228,Synthetic Resident 0228,1993-04-07,M,54027,Other residential treatment,House C,2025-09-12,2025-10-06,Left before completion,,,,Y,N,,,,4.3,Y,N,N,N,N,,,,
+R00214,Synthetic Resident 0214,1979-03-11,M,54003,Drug or treatment court,House C,2025-09-13,2026-01-11,Moved to other stable housing,,2025-11-12,,Y,N,N,N,,6.6,N,N,N,N,Y,N,Y,N,N
+R00429,Synthetic Resident 0429,1987-11-12,F,54003,Drug or treatment court,House F,2025-09-13,2025-09-21,Left before completion,,,,N,Y,,,,4.3,Y,N,N,Y,N,,,,
+R00239,Synthetic Resident 0239,1996-08-08,F,54031,Drug or treatment court,House C,2025-09-14,2025-10-02,Left before completion,,,,Y,N,,,,6.1,Y,N,N,N,N,,,,
+R00394,Synthetic Resident 0394,2003-05-31,F,54031,Mountaineer Recovery Center,House E,2025-09-14,2026-01-18,Moved to other stable housing,,2025-11-13,,Y,Y,N,N,,6.4,N,N,N,Y,Y,N,N,Y,N
+R00345,Synthetic Resident 0345,1981-01-30,M,54003,Mountaineer Recovery Center,House D,2025-09-17,2025-10-29,Left before completion,,,,Y,N,N,,,4.7,N,N,N,N,N,,,,
+R00432,Synthetic Resident 0432,1972-07-27,M,OOS-VA,Mountaineer Recovery Center,House F,2025-09-17,2025-09-21,Left before completion,,,,Y,N,,,,3.4,N,N,Y,N,Y,N,N,N,N
+R00446,Synthetic Resident 0446,1997-12-24,M,54061,Mountaineer Recovery Center,House F,2025-09-20,2026-01-27,Left before completion,,2025-11-19,,N,N,N,Y,,5.4,N,N,N,N,N,,,,
+R00427,Synthetic Resident 0427,1980-08-19,F,OOS-VA,Self or family,House F,2025-09-21,2026-07-18,Graduated: Recovery Village lease,,2025-11-20,2026-03-20,Y,N,Y,Y,N,5.2,N,N,N,N,Y,N,N,Y,Y
+R00146,Synthetic Resident 0146,1970-12-27,F,54039,Drug or treatment court,House B,2025-09-24,2025-09-29,Left before completion,,,,N,N,,,,4.2,Y,Y,Y,N,N,,,,
+R00430,Synthetic Resident 0430,1993-04-04,F,54037,Other residential treatment,House F,2025-09-25,2025-11-17,Relapse or rule violation,,,,N,N,Y,,,6.9,Y,N,N,N,Y,Y,N,N,Y
+R00433,Synthetic Resident 0433,1995-05-14,M,54003,"Hospital, ED or detox",House F,2025-09-25,2025-10-08,Relapse or rule violation,,,,Y,N,,,,4.1,Y,N,N,N,N,,,,
+R00413,Synthetic Resident 0413,1982-05-16,M,54107,Mountaineer Recovery Center,House E,2025-09-29,2026-07-16,Graduated: independent housing,,2025-11-28,2026-03-28,Y,N,N,Y,Y,4.0,N,N,N,N,Y,N,N,Y,N
+R00240,Synthetic Resident 0240,1997-07-17,M,54023,Mountaineer Recovery Center,House C,2025-10-08,2025-10-09,Relapse or rule violation,,,,N,N,,,,4.2,N,N,N,N,Y,N,N,Y,N
+R00229,Synthetic Resident 0229,1977-07-17,M,54065,Mountaineer Recovery Center,House C,2025-10-10,2025-10-30,Left before completion,,,,Y,N,,,,4.7,N,N,N,N,Y,N,N,N,N
+R00363,Synthetic Resident 0363,1987-02-18,F,54003,Mountaineer Recovery Center,House D,2025-10-10,2025-10-18,Left before completion,,,,Y,Y,,,,4.6,Y,N,Y,Y,Y,Y,N,N,Y
+R00285,Synthetic Resident 0285,1982-12-19,M,54003,Mountaineer Recovery Center,House C,2025-10-12,2025-10-23,Relapse or rule violation,,,,Y,N,,,,5.8,N,N,N,N,N,,,,
+R00147,Synthetic Resident 0147,1986-01-10,M,54003,Mountaineer Recovery Center,House B,2025-10-13,2026-08-12,Graduated: independent housing,,2025-12-12,2026-04-11,Y,N,N,Y,Y,4.0,N,N,N,N,N,,,,
+R00241,Synthetic Resident 0241,1983-03-20,F,OOS-MD,Mountaineer Recovery Center,House C,2025-10-14,2026-11-21,Graduated: Recovery Village lease,,2025-12-13,2026-04-12,N,N,Y,N,N,5.9,Y,N,N,N,N,,,,
+R00126,Synthetic Resident 0126,1973-11-13,M,54039,Mountaineer Recovery Center,House B,2025-10-16,2026-06-18,Graduated: independent housing,,2025-12-15,,Y,N,N,Y,Y,3.8,N,N,Y,N,Y,N,N,Y,Y
+R00407,Synthetic Resident 0407,1983-02-15,M,54003,"Hospital, ED or detox",House E,2025-10-17,2025-11-03,Left before completion,,,,N,N,,,,2.7,Y,N,N,N,Y,Y,N,Y,N
+R00189,Synthetic Resident 0189,1985-06-21,F,OOS-PA,Drug or treatment court,House B,2025-10-18,,,3,2025-12-17,2026-04-16,N,N,N,Y,Y,4.6,Y,N,N,N,Y,N,N,Y,Y
+R00434,Synthetic Resident 0434,1994-07-11,M,54003,Mountaineer Recovery Center,House F,2025-10-19,2025-12-19,Left before completion,,2025-12-18,,Y,N,Y,,,2.0,Y,N,N,N,Y,N,N,Y,N
+R00160,Synthetic Resident 0160,1967-06-19,F,OOS-PA,Mountaineer Recovery Center,House B,2025-10-20,2025-10-22,Relapse or rule violation,,,,N,N,,,,6.8,N,N,N,N,Y,N,N,Y,N
+R00356,Synthetic Resident 0356,1986-05-07,F,54057,Mountaineer Recovery Center,House D,2025-10-23,2026-05-02,Incarcerated,,2025-12-22,2026-04-21,N,N,N,N,N,5.6,N,N,N,N,Y,Y,N,Y,Y
+R00305,Synthetic Resident 0305,1996-03-11,F,OOS-MD,Mountaineer Recovery Center,House D,2025-10-24,2026-04-30,Relapse or rule violation,,2025-12-23,2026-04-22,Y,N,N,Y,Y,3.3,N,N,N,N,N,,,,
+R00286,Synthetic Resident 0286,1987-12-20,F,54003,"Hospital, ED or detox",House C,2025-10-27,2026-06-30,Graduated: independent housing,,2025-12-26,2026-04-25,N,N,N,Y,Y,3.5,N,N,N,N,N,,,,
+R00161,Synthetic Resident 0161,1975-05-01,M,OOS-VA,Self or family,House B,2025-10-29,2025-11-02,Relapse or rule violation,,,,Y,N,,,,6.5,N,N,N,N,N,,,,
+R00101,Synthetic Resident 0101,1981-09-20,M,54003,Drug or treatment court,House B,2025-11-05,2026-05-05,Graduated: Recovery Village lease,,2026-01-04,2026-05-04,N,N,N,N,Y,4.1,Y,N,N,N,N,,,,
+R00259,Synthetic Resident 0259,1986-11-10,M,54065,Other residential treatment,House C,2025-11-06,2026-05-06,Graduated: independent housing,,2026-01-05,2026-05-05,Y,N,N,Y,Y,4.9,N,N,N,N,N,,,,
+R00364,Synthetic Resident 0364,1993-06-06,M,54061,Self or family,House D,2025-11-06,2026-08-12,Graduated: independent housing,,2026-01-05,2026-05-05,Y,Y,N,N,Y,4.2,Y,N,N,Y,N,,,,
+R00346,Synthetic Resident 0346,1984-01-25,F,OOS-VA,Mountaineer Recovery Center,House D,2025-11-07,2026-01-30,Incarcerated,,2026-01-06,,Y,N,N,,,6.2,N,N,N,N,Y,Y,N,N,N
+R00162,Synthetic Resident 0162,1994-10-05,F,54037,"Hospital, ED or detox",House B,2025-11-08,2025-11-16,Relapse or rule violation,,,,Y,N,,,,6.4,Y,N,N,N,N,,,,
+R00408,Synthetic Resident 0408,1995-04-13,M,54003,"Hospital, ED or detox",House E,2025-11-11,2025-11-24,Relapse or rule violation,,,,Y,N,,,,4.7,Y,N,N,N,Y,Y,N,Y,Y
+R00387,Synthetic Resident 0387,1995-10-03,F,54003,"Hospital, ED or detox",House E,2025-11-13,2025-11-26,Relapse or rule violation,,,,Y,N,,,,3.0,N,N,N,N,N,,,,
+R00230,Synthetic Resident 0230,1992-08-22,F,54003,Mountaineer Recovery Center,House C,2025-11-14,2026-09-26,Graduated: independent housing,,2026-01-13,,N,N,N,Y,Y,4.5,N,N,N,N,Y,N,N,Y,Y
+R00249,Synthetic Resident 0249,1991-11-03,F,54003,Mountaineer Recovery Center,House C,2025-11-17,2026-08-27,Graduated: independent housing,,2026-01-16,,Y,N,N,Y,Y,6.7,N,N,N,N,Y,Y,N,Y,Y
+R00200,Synthetic Resident 0200,2003-11-16,M,54003,Drug or treatment court,House B,2025-11-27,2025-12-03,Left before completion,,,,Y,N,,,,3.8,Y,N,N,N,N,,,,
+R00163,Synthetic Resident 0163,1993-07-31,M,54003,Mountaineer Recovery Center,House B,2025-11-28,2026-11-26,Graduated: independent housing,,2026-01-27,2026-05-27,N,N,Y,N,Y,6.1,N,N,Y,N,Y,Y,N,Y,Y
+R00388,Synthetic Resident 0388,1988-06-30,F,54003,Other residential treatment,House E,2025-11-30,2026-10-03,Graduated: independent housing,,2026-01-29,2026-05-29,Y,N,N,N,Y,2.7,N,N,N,N,Y,N,N,Y,Y
+R00330,Synthetic Resident 0330,1997-01-14,M,OOS-MD,Mountaineer Recovery Center,House D,2025-12-02,2026-03-02,Relapse or rule violation,,2026-01-31,,N,N,Y,Y,,3.0,N,N,N,N,Y,N,Y,N,N
+R00431,Synthetic Resident 0431,1997-04-08,M,54031,Drug or treatment court,House F,2025-12-02,,,3,2026-01-31,2026-05-31,N,N,Y,Y,Y,2.1,Y,N,N,N,N,,,,
+R00444,Synthetic Resident 0444,1979-04-19,M,54107,Mountaineer Recovery Center,House F,2025-12-02,2025-12-16,Left before completion,,,,N,Y,,,,3.3,N,Y,N,Y,N,,,,
+R00409,Synthetic Resident 0409,1994-02-28,M,54003,Mountaineer Recovery Center,House E,2025-12-09,2026-11-16,Graduated: independent housing,,2026-02-07,2026-06-07,N,N,N,N,Y,7.7,N,N,N,N,Y,N,N,Y,Y
+R00201,Synthetic Resident 0201,1996-10-06,F,54003,Mountaineer Recovery Center,House B,2025-12-11,2026-01-08,Relapse or rule violation,,,,N,N,,,,3.9,N,N,Y,N,Y,N,N,N,Y
+R00445,Synthetic Resident 0445,2000-09-24,M,54003,Self or family,House F,2025-12-23,,,3,2026-02-21,2026-06-21,N,N,Y,N,Y,3.8,Y,N,N,N,Y,N,N,Y,Y
+R00008,Synthetic Resident 0008,1993-11-07,M,54003,Drug or treatment court,House A,2025-12-29,2026-01-04,Relapse or rule violation,,,,N,Y,,,,2.5,Y,N,Y,Y,N,,,,
+R00435,Synthetic Resident 0435,1995-08-14,F,54003,Mountaineer Recovery Center,House F,2026-01-06,2026-01-13,Left before completion,,,,N,N,,,,8.2,N,N,N,N,N,,,,
+R00297,Synthetic Resident 0297,1985-05-09,M,54081,Mountaineer Recovery Center,House C,2026-01-22,,,3,2026-03-23,2026-07-21,N,N,Y,Y,Y,7.2,N,N,N,N,Y,N,N,Y,Y
+R00436,Synthetic Resident 0436,1977-05-06,F,OOS-VA,Self or family,House F,2026-01-22,2026-03-07,Left before completion,,,,N,N,Y,,,4.6,Y,N,Y,N,N,,,,
+R00009,Synthetic Resident 0009,1995-01-13,F,OOS-VA,Drug or treatment court,House A,2026-01-23,2026-05-22,Relapse or rule violation,,2026-03-24,,Y,N,Y,Y,,3.4,Y,Y,Y,N,Y,N,N,N,Y
+R00269,Synthetic Resident 0269,1991-10-26,M,54003,Other residential treatment,House C,2026-01-23,2026-01-30,Relapse or rule violation,,,,N,N,,,,7.4,N,N,N,N,N,,,,
+R00202,Synthetic Resident 0202,1987-03-25,M,54003,Drug or treatment court,House B,2026-01-26,2026-02-03,Relapse or rule violation,,,,Y,Y,,,,1.9,N,N,Y,Y,N,,,,
+R00215,Synthetic Resident 0215,1983-01-16,M,54037,Mountaineer Recovery Center,House C,2026-01-29,2026-08-10,Graduated: independent housing,,2026-03-30,2026-07-28,Y,N,N,Y,Y,5.8,N,N,N,N,Y,N,N,Y,Y
+R00067,Synthetic Resident 0067,1981-03-12,F,OOS-PA,Mountaineer Recovery Center,House A,2026-01-31,2026-02-10,Left before completion,,,,N,N,,,,6.8,N,Y,Y,N,N,,,,
+R00395,Synthetic Resident 0395,1996-12-24,F,54003,Other residential treatment,House E,2026-01-31,2026-04-18,Relapse or rule violation,,2026-04-01,,N,Y,N,,,3.2,N,N,N,Y,Y,N,N,N,N
+R00270,Synthetic Resident 0270,1994-01-25,F,54003,"Hospital, ED or detox",House C,2026-02-02,2026-06-28,Relapse or rule violation,,2026-04-03,,N,Y,N,N,,2.6,N,N,N,Y,Y,Y,N,N,N
+R00042,Synthetic Resident 0042,1976-08-20,M,OOS-PA,Mountaineer Recovery Center,House A,2026-02-05,2026-09-10,Graduated: Recovery Village lease,,2026-04-06,2026-08-04,Y,N,Y,Y,Y,4.0,Y,N,N,N,Y,N,N,Y,Y
+R00203,Synthetic Resident 0203,1993-12-10,M,OOS-MD,Other residential treatment,House B,2026-02-06,2026-04-10,Moved to other stable housing,,2026-04-07,,Y,N,N,,,3.5,N,N,N,N,Y,Y,N,Y,Y
+R00442,Synthetic Resident 0442,1999-02-16,M,54065,Drug or treatment court,House F,2026-02-06,,,3,2026-04-07,2026-08-05,Y,N,Y,Y,N,4.9,Y,N,N,N,Y,N,N,Y,Y
+R00347,Synthetic Resident 0347,1981-02-09,M,54003,Mountaineer Recovery Center,House D,2026-02-10,2026-03-26,Left before completion,,,,N,Y,N,,,3.9,N,Y,N,Y,Y,Y,N,Y,N
+R00447,Synthetic Resident 0447,1991-02-17,F,OOS-MD,Mountaineer Recovery Center,House F,2026-02-13,2026-02-17,Relapse or rule violation,,,,N,N,,,,4.0,Y,N,N,N,N,,,,
+R00068,Synthetic Resident 0068,1971-11-09,F,54037,Mountaineer Recovery Center,House A,2026-03-02,,,3,2026-05-01,2026-08-29,Y,N,N,Y,Y,1.6,Y,N,N,N,Y,N,N,Y,Y
+R00090,Synthetic Resident 0090,1995-07-27,M,54065,Other residential treatment,House A,2026-03-02,2026-07-19,Relapse or rule violation,,2026-05-01,,Y,N,N,N,,5.1,N,N,Y,N,N,,,,
+R00448,Synthetic Resident 0448,1983-11-13,M,54039,Mountaineer Recovery Center,House F,2026-03-05,,,3,2026-05-04,2026-09-01,N,N,N,Y,N,6.3,Y,N,N,N,Y,N,N,Y,Y
+R00315,Synthetic Resident 0315,1987-03-15,M,54037,Mountaineer Recovery Center,House D,2026-03-09,2026-10-30,Graduated: independent housing,,2026-05-08,2026-09-05,N,Y,N,Y,N,6.0,N,N,N,Y,N,,,,
+R00018,Synthetic Resident 0018,1983-07-30,M,OOS-MD,Drug or treatment court,House A,2026-03-12,,,3,2026-05-11,2026-09-08,N,Y,Y,N,N,2.3,N,Y,N,Y,Y,N,N,Y,Y
+R00404,Synthetic Resident 0404,1972-09-14,M,54003,Other residential treatment,House E,2026-03-17,2026-03-18,Left before completion,,,,Y,N,,,,4.3,Y,N,N,N,N,,,,
+R00437,Synthetic Resident 0437,2002-09-07,M,54039,Mountaineer Recovery Center,House F,2026-03-19,2026-09-16,Graduated: independent housing,,2026-05-18,2026-09-15,Y,Y,N,Y,Y,7.8,N,N,N,Y,Y,N,N,N,Y
+R00179,Synthetic Resident 0179,1974-06-27,M,54003,Drug or treatment court,House B,2026-03-20,,,1,,,N,N,Y,Y,Y,4.2,N,N,Y,N,Y,N,N,Y,Y
+R00331,Synthetic Resident 0331,1986-11-11,F,54003,Mountaineer Recovery Center,House D,2026-03-20,2026-09-14,Left before completion,,2026-05-19,,Y,N,N,Y,,2.9,N,N,Y,N,Y,N,N,N,N
+R00405,Synthetic Resident 0405,1978-04-18,M,54003,Other residential treatment,House E,2026-03-30,,,3,2026-05-29,2026-09-26,N,N,N,Y,Y,5.0,N,N,N,N,Y,N,N,Y,N
+R00114,Synthetic Resident 0114,1979-12-01,M,OOS-MD,Other residential treatment,House B,2026-04-05,2026-06-25,Left before completion,,2026-06-04,,Y,N,Y,,,5.5,N,Y,Y,N,N,,,,
+R00348,Synthetic Resident 0348,1991-03-20,M,54037,Drug or treatment court,House D,2026-04-09,2026-10-15,Relapse or rule violation,,2026-06-08,2026-10-06,Y,Y,N,Y,N,2.4,Y,N,Y,Y,Y,N,N,Y,Y
+R00424,Synthetic Resident 0424,1991-08-16,M,OOS-MD,"Hospital, ED or detox",House F,2026-04-11,2026-04-20,Relapse or rule violation,,,,N,N,,,,7.7,Y,N,Y,N,Y,N,N,Y,N
+R00204,Synthetic Resident 0204,1988-06-27,F,54003,Mountaineer Recovery Center,House B,2026-04-22,2026-10-11,Relapse or rule violation,,2026-06-21,,N,Y,N,Y,,4.6,N,N,N,Y,Y,N,N,N,Y
+R00425,Synthetic Resident 0425,1993-12-08,M,54003,Mountaineer Recovery Center,House F,2026-04-23,2026-10-21,Graduated: independent housing,,2026-06-22,2026-10-20,Y,N,N,N,Y,2.5,Y,N,Y,N,Y,Y,N,Y,Y
+R00056,Synthetic Resident 0056,1981-10-07,F,OOS-MD,Other residential treatment,House A,2026-04-28,,,3,2026-06-27,2026-10-25,Y,N,Y,Y,N,3.0,N,N,Y,N,Y,N,N,Y,Y
+R00396,Synthetic Resident 0396,1995-04-04,F,54003,Self or family,House E,2026-05-01,2026-07-09,Left before completion,,2026-06-30,,N,N,N,,,1.2,Y,Y,N,N,Y,Y,N,Y,Y
+R00306,Synthetic Resident 0306,1994-02-25,F,54003,Mountaineer Recovery Center,House D,2026-05-08,2026-10-03,Relapse or rule violation,,2026-07-07,,Y,N,Y,Y,,3.2,N,N,N,N,Y,N,N,Y,Y
+R00260,Synthetic Resident 0260,1997-09-03,M,54003,Mountaineer Recovery Center,House C,2026-05-17,2026-05-21,Left before completion,,,,Y,N,,,,7.2,N,N,Y,N,Y,Y,N,Y,Y
+R00357,Synthetic Resident 0357,1998-08-17,M,54003,Mountaineer Recovery Center,House D,2026-05-22,2026-09-14,Left before completion,,2026-07-21,,Y,Y,N,Y,,5.3,N,N,N,Y,Y,N,N,N,N
+R00102,Synthetic Resident 0102,1982-09-10,M,OOS-PA,Mountaineer Recovery Center,House B,2026-05-24,2026-08-22,Left before completion,,2026-07-23,,N,N,N,Y,,4.3,N,Y,N,N,Y,N,N,N,N
+R00010,Synthetic Resident 0010,1977-07-01,M,54037,Other residential treatment,House A,2026-05-26,2026-11-15,Moved to other stable housing,,2026-07-25,,N,N,N,Y,,6.1,N,N,N,N,Y,N,Y,Y,Y
+R00261,Synthetic Resident 0261,1976-06-11,F,54003,Other residential treatment,House C,2026-05-28,2026-05-31,Relapse or rule violation,,,,Y,N,,,,4.5,N,N,N,N,Y,Y,N,Y,Y
+R00422,Synthetic Resident 0422,1994-12-01,M,54003,Mountaineer Recovery Center,House E,2026-05-28,,,3,2026-07-27,2026-11-24,Y,Y,Y,N,Y,3.3,N,N,Y,Y,Y,N,N,Y,Y
+R00262,Synthetic Resident 0262,1979-08-07,M,OOS-PA,Mountaineer Recovery Center,House C,2026-06-20,,,2,2026-08-19,,N,N,Y,N,,3.7,N,N,N,N,,,,,
+R00127,Synthetic Resident 0127,1988-02-15,M,OOS-MD,Mountaineer Recovery Center,House B,2026-06-30,2026-07-25,Left before completion,,,,Y,Y,,,,6.6,N,N,N,Y,,,,,
+R00271,Synthetic Resident 0271,1967-12-05,M,54003,Drug or treatment court,House C,2026-07-06,,,2,2026-09-04,,Y,N,N,N,,4.6,N,N,N,N,,,,,
+R00322,Synthetic Resident 0322,2005-03-23,M,54037,Mountaineer Recovery Center,House D,2026-07-09,2026-09-29,Moved to other stable housing,,,,Y,N,Y,,,3.6,N,N,N,N,,,,,
+R00115,Synthetic Resident 0115,1997-04-22,M,54061,Mountaineer Recovery Center,House B,2026-07-11,,,2,2026-09-09,,N,N,N,N,,6.2,N,N,Y,N,,,,,
+R00373,Synthetic Resident 0373,2000-06-19,F,OOS-VA,Mountaineer Recovery Center,House D,2026-07-12,2026-07-19,Left before completion,,,,Y,Y,,,,4.5,N,N,N,Y,,,,,
+R00397,Synthetic Resident 0397,1994-09-24,M,54027,Other residential treatment,House E,2026-07-15,2026-08-31,Moved to other stable housing,,,,N,N,N,,,3.8,Y,Y,N,N,,,,,
+R00287,Synthetic Resident 0287,1987-12-17,M,54037,Mountaineer Recovery Center,House C,2026-07-16,,,2,2026-09-14,,Y,N,N,N,,5.2,N,N,N,N,,,,,
+R00440,Synthetic Resident 0440,1984-02-09,M,OOS-MD,Drug or treatment court,House F,2026-07-17,,,1,,,Y,N,Y,Y,,4.3,N,Y,N,N,,,,,
+R00414,Synthetic Resident 0414,1993-10-17,F,54003,Self or family,House E,2026-07-24,2026-08-04,Relapse or rule violation,,,,Y,N,,,,4.0,N,N,N,N,,,,,
+R00374,Synthetic Resident 0374,1978-03-20,F,54061,Mountaineer Recovery Center,House D,2026-07-31,,,2,2026-09-29,,Y,N,Y,Y,,3.8,N,N,N,N,,,,,
+R00428,Synthetic Resident 0428,1972-04-02,F,54039,Other residential treatment,House F,2026-08-03,,,2,2026-10-02,,N,N,N,Y,,4.2,N,N,N,N,,,,,
+R00128,Synthetic Resident 0128,1991-09-25,F,54003,Other residential treatment,House B,2026-08-04,2026-08-09,Relapse or rule violation,,,,N,N,,,,4.5,N,N,N,N,,,,,
+R00091,Synthetic Resident 0091,1989-09-29,F,54077,Self or family,House A,2026-08-06,2026-09-03,Left before completion,,,,N,N,,,,2.0,Y,N,N,N,,,,,
+R00415,Synthetic Resident 0415,1994-01-16,M,OOS-MD,Mountaineer Recovery Center,House E,2026-08-12,2026-08-26,Left before completion,,,,N,N,,,,4.1,N,N,N,N,,,,,
+R00148,Synthetic Resident 0148,1982-03-24,F,54039,Mountaineer Recovery Center,House B,2026-08-19,,,2,2026-10-18,,N,N,N,Y,,3.9,Y,N,N,N,,,,,
+R00365,Synthetic Resident 0365,1994-11-11,F,54039,Other residential treatment,House D,2026-08-20,2026-11-13,Left before completion,,2026-10-19,,Y,N,N,,,2.7,Y,N,N,N,,,,,
+R00216,Synthetic Resident 0216,1987-07-24,M,54065,Self or family,House C,2026-08-21,2026-08-28,Left before completion,,,,Y,N,,,,6.7,Y,Y,N,N,,,,,
+R00129,Synthetic Resident 0129,1997-08-16,F,54039,Other residential treatment,House B,2026-08-23,2026-09-15,Relapse or rule violation,,,,N,N,,,,3.0,Y,N,Y,N,,,,,
+R00103,Synthetic Resident 0103,1966-11-16,F,OOS-MD,Mountaineer Recovery Center,House B,2026-08-27,2026-09-01,Relapse or rule violation,,,,Y,N,,,,3.6,N,N,N,N,,,,,
+R00079,Synthetic Resident 0079,1987-12-17,F,54003,Mountaineer Recovery Center,House A,2026-09-04,,,2,2026-11-03,,N,N,Y,,,2.6,N,N,N,N,,,,,
+R00104,Synthetic Resident 0104,1980-04-12,M,54003,Mountaineer Recovery Center,House B,2026-09-07,,,2,2026-11-06,,N,N,N,,,2.0,N,N,N,N,,,,,
+R00250,Synthetic Resident 0250,1966-11-25,F,54107,Mountaineer Recovery Center,House C,2026-09-09,,,2,2026-11-08,,Y,N,N,,,5.2,Y,N,N,N,,,,,
+R00416,Synthetic Resident 0416,1983-01-26,F,54061,"Hospital, ED or detox",House E,2026-09-09,2026-09-11,Transferred to higher level of care,,,,Y,N,,,,3.0,Y,Y,N,N,,,,,
+R00217,Synthetic Resident 0217,1993-06-27,F,54003,Mountaineer Recovery Center,House C,2026-09-13,2026-09-14,Relapse or rule violation,,,,N,N,,,,6.5,Y,N,N,N,,,,,
+R00417,Synthetic Resident 0417,1981-12-15,F,54037,Mountaineer Recovery Center,House E,2026-09-16,,,2,2026-11-15,,Y,N,Y,,,4.1,Y,Y,N,N,,,,,
+R00398,Synthetic Resident 0398,1977-04-30,M,54037,Mountaineer Recovery Center,House E,2026-09-18,,,2,2026-11-17,,Y,Y,N,,,4.1,N,N,N,Y,,,,,
+R00092,Synthetic Resident 0092,1997-09-03,M,OOS-MD,Mountaineer Recovery Center,House A,2026-09-21,,,2,2026-11-20,,N,N,N,,,6.8,Y,N,Y,N,,,,,
+R00218,Synthetic Resident 0218,1993-11-08,M,54027,Other residential treatment,House C,2026-09-23,2026-11-10,Left before completion,,,,Y,N,Y,,,3.0,N,N,N,N,,,,,
+R00130,Synthetic Resident 0130,1979-11-13,M,54039,Self or family,House B,2026-09-24,2026-11-07,Relapse or rule violation,,,,N,N,N,,,6.2,N,Y,N,N,,,,,
+R00043,Synthetic Resident 0043,1987-11-01,M,54037,Drug or treatment court,House A,2026-09-29,2026-10-18,Relapse or rule violation,,,,Y,N,,,,4.4,N,N,N,N,,,,,
+R00438,Synthetic Resident 0438,1973-12-23,M,54003,Drug or treatment court,House F,2026-10-01,,,1,,,Y,Y,N,,,6.2,N,Y,N,Y,,,,,
+R00358,Synthetic Resident 0358,1979-05-17,M,54027,Mountaineer Recovery Center,House D,2026-10-02,,,1,,,Y,N,N,,,4.8,N,N,N,N,,,,,
+R00332,Synthetic Resident 0332,1989-01-30,F,54037,Self or family,House D,2026-10-04,,,1,,,Y,N,N,,,4.3,N,N,N,N,,,,,
+R00030,Synthetic Resident 0030,1974-08-14,M,OOS-MD,Drug or treatment court,House A,2026-10-08,2026-10-21,Relapse or rule violation,,,,N,N,,,,6.0,Y,Y,N,N,,,,,
+R00389,Synthetic Resident 0389,1985-10-01,M,54037,Mountaineer Recovery Center,House E,2026-10-11,,,1,,,N,N,N,,,2.3,N,N,N,N,,,,,
+R00307,Synthetic Resident 0307,1975-09-21,F,54065,Mountaineer Recovery Center,House D,2026-10-12,,,1,,,Y,Y,Y,,,5.4,Y,N,N,Y,,,,,
+R00323,Synthetic Resident 0323,1985-06-08,M,54037,"Hospital, ED or detox",House D,2026-10-15,,,1,,,Y,N,Y,,,3.7,Y,N,Y,N,,,,,
+R00231,Synthetic Resident 0231,2002-06-27,F,54003,Mountaineer Recovery Center,House C,2026-10-17,2026-10-23,Left before completion,,,,Y,Y,,,,4.9,N,N,N,Y,,,,,
+R00383,Synthetic Resident 0383,1996-05-23,F,OOS-VA,Self or family,House E,2026-10-24,,,1,,,Y,N,Y,,,3.3,Y,N,N,N,,,,,
+R00044,Synthetic Resident 0044,1993-05-21,M,OOS-MD,Mountaineer Recovery Center,House A,2026-10-29,,,1,,,N,N,Y,,,4.7,N,N,N,N,,,,,
+R00378,Synthetic Resident 0378,1995-01-02,F,54039,Mountaineer Recovery Center,House E,2026-10-30,2026-11-08,Left before completion,,,,Y,N,,,,4.5,Y,N,N,N,,,,,
+R00205,Synthetic Resident 0205,1987-04-20,F,54003,Mountaineer Recovery Center,House B,2026-11-01,,,1,,,Y,N,,,,5.0,Y,Y,N,N,,,,,
+R00349,Synthetic Resident 0349,1971-06-19,M,54065,Other residential treatment,House D,2026-11-04,,,1,,,N,Y,,,,7.2,N,Y,Y,Y,,,,,
+R00031,Synthetic Resident 0031,1991-07-26,M,54061,Other residential treatment,House A,2026-11-08,,,1,,,Y,N,,,,2.6,N,N,N,N,,,,,
+R00232,Synthetic Resident 0232,1985-05-13,M,54039,Self or family,House C,2026-11-09,,,1,,,N,Y,,,,6.8,N,N,N,Y,,,,,
+R00426,Synthetic Resident 0426,1996-07-14,M,54037,Mountaineer Recovery Center,House F,2026-11-09,,,1,,,Y,N,,,,4.7,N,N,N,N,,,,,
+R00316,Synthetic Resident 0316,1967-10-29,F,54081,Self or family,House D,2026-11-16,,,1,,,Y,Y,,,,3.3,Y,N,N,Y,,,,,
+R00379,Synthetic Resident 0379,2000-02-28,F,54003,Mountaineer Recovery Center,House E,2026-11-21,,,1,,,N,N,,,,5.3,Y,N,N,N,,,,,
+R00011,Synthetic Resident 0011,1995-08-11,F,54003,Self or family,House A,2026-11-22,,,1,,,Y,N,,,,1.1,N,N,N,N,,,,,
+R00131,Synthetic Resident 0131,1992-06-04,F,54033,Other residential treatment,House B,2026-11-23,,,1,,,N,N,,,,4.2,N,N,N,N,,,,,
+R00219,Synthetic Resident 0219,1969-08-10,M,54037,Self or family,House C,2026-11-26,,,1,,,Y,Y,,,,4.6,Y,N,Y,Y,,,,,
+R00366,Synthetic Resident 0366,1974-11-07,M,54003,Mountaineer Recovery Center,House D,2026-11-28,,,1,,,Y,Y,,,,3.5,N,N,Y,Y,,,,,

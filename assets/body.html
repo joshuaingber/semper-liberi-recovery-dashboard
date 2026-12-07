@@ -1,0 +1,169 @@
+<a class="sr-only" href="#main">Skip to content</a>
+<div class="synbar" role="note" aria-label="Synthetic data notice">
+  <div class="wrap"><b>Synthetic data</b><span>Resident figures are computer-generated, not Semper Liberi results. Overdose data is real. <a href="#privacy">How real data would flow</a></span></div>
+</div>
+<header class="mast">
+  <div class="brandbar wrap">
+    <a class="brandbar-logo" href="https://business.wvu.edu/" rel="noopener">
+      <img src="wvu-flying-wv.png" alt="West Virginia University Flying WV"
+           onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+      <span class="brandbar-wordmark" hidden aria-hidden="true"><b>WVU</b> John Chambers College of Business and Economics</span>
+    </a>
+    <p class="brandbar-attr">A demonstration prepared by <strong>Joshua Ingber</strong>, <strong>John Chambers College of Business and Economics</strong>, West Virginia University, for discussion with Semper Liberi.</p>
+  </div>
+  <div class="wrap">
+    <p class="eyebrow"><span>Recovery housing outcomes</span><span>Berkeley County, WV</span><span>Demo build</span></p>
+    <div class="mast-grid">
+      <div>
+        <h1>Semper Liberi <em>Recovery Village</em> Dashboard</h1>
+        <p class="thesis" id="thesis"></p>
+      </div>
+      <div class="silhouette" aria-hidden="true"><svg id="sil"></svg></div>
+    </div>
+    <div class="stamp"><span id="stamp-built"></span><span>Resident data: synthetic, through <span id="asof"></span></span><span>Overdose data: CDC NCHS, as of <span id="cdcasof"></span></span></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section aria-labelledby="ov-h">
+    <div class="sec-head">
+      <p class="eyebrow">At a glance <span class="chip syn">Synthetic</span></p>
+      <h2 id="ov-h">The village in six numbers</h2>
+      <p>Each figure is computed from resident records by a script that runs on the provider's own computer. Only the totals below leave that machine.</p>
+    </div>
+    <dl class="tiles" id="tiles"></dl>
+  </section>
+
+  <section aria-labelledby="path-h">
+    <div class="sec-head">
+      <p class="eyebrow">The path through the village <span class="chip syn">Synthetic</span></p>
+      <h2 id="path-h">How far residents get</h2>
+      <p>The demo assumes three phases with graduation at the end. The real phase names and rules would come from Semper Liberi.</p>
+    </div>
+    <div class="charts">
+      <figure class="chart"><figcaption><b>Movement through the phases</b><span>Bar length is the number who entered each phase.</span></figcaption>
+        <div class="funnel" id="c-phase" role="img"></div>
+        <div class="key"><span><i class="g1" style="background:var(--sf)"></i>Moved on</span><span><i style="background:var(--mf)"></i>Left</span><span><i style="background:var(--c2)"></i>Still in phase</span></div>
+        <div id="d-phases"></div>
+        <p class="src">Source: synthetic resident records, aggregated by <code>pipeline/aggregate.py</code></p></figure>
+      <figure class="chart"><figcaption><b>Staying the course</b><span>Share who had not left before graduating, by day in residence.</span></figcaption>
+        <div class="plot" id="c-ret" role="img"></div><div id="d-retention"></div>
+        <p class="src">Kaplan-Meier estimate. Graduates and current residents count as still on course.</p></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="out-h">
+    <div class="sec-head">
+      <p class="eyebrow">Outcomes <span class="chip syn">Synthetic</span></p>
+      <h2 id="out-h">What changes for residents</h2>
+      <p>The intake and six-month items follow the SAMHSA GPRA client outcome domains, which federal funders already ask grantees to collect.</p>
+    </div>
+    <div class="charts">
+      <figure class="chart"><figcaption><b>Intake vs. six months, same residents</b><span>Grey dot is intake. Blue dot is the six-month follow-up.</span></figcaption>
+        <div class="plot" id="c-gpra" role="img"></div><div id="d-gpra"></div>
+        <p class="src" id="gpra-note"></p></figure>
+      <figure class="chart"><figcaption><b>Employment over the stay</b><span>Share employed, among residents still in the village at each point.</span></figcaption>
+        <div class="plot" id="c-emp" role="img"></div><div id="d-employment"></div>
+        <p class="src">Source: synthetic resident records</p></figure>
+      <figure class="chart"><figcaption><b>How residents left, by year</b><span>All discharges. Hatched segments combine cells hidden to protect privacy.</span></figcaption>
+        <div id="c-dis" role="img"></div>
+        <div class="key" id="k-dis"></div>
+        <div id="d-discharges"></div>
+        <p class="src">Source: synthetic resident records</p></figure>
+      <figure class="chart"><figcaption><b>Negative drug screens</b><span>Share of screens negative, by quarter. Gaps are suppressed quarters.</span></figcaption>
+        <div class="plot" id="c-ua" role="img"></div><div id="d-screens"></div>
+        <p class="src">Early quarters are hidden because fewer than 11 screens were positive.</p></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="who-h">
+    <div class="sec-head">
+      <p class="eyebrow">Who the village serves <span class="chip syn">Synthetic</span></p>
+      <h2 id="who-h">Where residents come from</h2>
+      <p>Hatched counties sent between 1 and 10 residents, so their counts are hidden. Light grey counties sent none.</p>
+    </div>
+    <div class="charts">
+      <figure class="chart"><figcaption><b>County of origin</b><span id="origin-cap"></span></figcaption>
+        <div class="mapwrap" id="c-origin" role="img"></div>
+        <div class="legend" id="l-origin"></div><div id="d-origin"></div>
+        <p class="src">Source: synthetic resident records. County boundaries: U.S. Census via plotly.</p></figure>
+      <figure class="chart"><figcaption><b>Referral source and age</b><span>Residents served since opening.</span></figcaption>
+        <div id="c-ref"></div><div id="d-referral"></div>
+        <div id="c-age" style="margin-top:1rem"></div><div id="d-age"></div>
+        <p class="src">Source: synthetic resident records</p></figure>
+    </div>
+    <div class="charts" style="margin-top:clamp(14px,2vw,22px)">
+      <figure class="chart"><figcaption><b>Census and capacity</b><span>Residents in the village at mid-month. Dashed line is beds.</span></figcaption>
+        <div class="plot" id="c-cen" role="img"></div><div id="d-census"></div>
+        <p class="src">The hatched band marks months with fewer than 11 residents, which are hidden.</p></figure>
+      <figure class="chart"><figcaption><b>Graduation rate by MOUD status</b><span>Medication for opioid use disorder at admission. Share of discharges that were graduations.</span></figcaption>
+        <div id="c-moud"></div><div id="d-moud"></div>
+        <p class="src">Descriptive only. Residents on MOUD differ in other ways, so this is not a treatment effect.</p></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctx-h">
+    <div class="sec-head">
+      <p class="eyebrow">Community context <span class="chip pub">Public data</span></p>
+      <h2 id="ctx-h">The need in the Eastern Panhandle</h2>
+      <p>Drug overdose deaths per 100,000 residents, over rolling 12-month windows. These are real, provisional CDC counts, not synthetic.</p>
+    </div>
+    <div class="charts">
+      <figure class="chart"><figcaption><b>Overdose death rate by county</b><span id="odmap-cap"></span></figcaption>
+        <div class="mapwrap" id="c-odmap" role="img"></div>
+        <div class="legend" id="l-odmap"></div><div id="d-odmap"></div>
+        <p class="src">Source: <a href="https://data.cdc.gov/NCHS/VSRR-Provisional-County-Level-Drug-Overdose-Death-Counts/gb4e-yj24">CDC NCHS provisional county counts</a> (NCHS hides counts of 1 to 9); <a href="https://www.census.gov/programs-surveys/popest.html">Census population estimates</a>.</p></figure>
+      <figure class="chart"><figcaption><b>Overdose death rate over time</b><span>12-month-ending deaths per 100,000 residents.</span></figcaption>
+        <div class="plot" id="c-odtrend" role="img"></div><div id="d-odtrend"></div>
+        <p class="src" id="odtrend-note"></p></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="privacy">
+    <div class="sec-head">
+      <p class="eyebrow">Privacy by design</p>
+      <h2 id="privacy">How real data would reach this page</h2>
+      <p>Behave Health has no public API, but it can export reports to CSV on a schedule. That export is the link. Record-level data never leaves Semper Liberi.</p>
+    </div>
+    <ol class="flow">
+      <li class="private"><span class="where">Semper Liberi computer</span><b>1. Behave Health export</b>Staff save a scheduled Live Report as CSV. Names, birth dates and exact dates stay on this machine.</li>
+      <li class="private"><span class="where">Semper Liberi computer</span><b>2. Local aggregation</b>A short Python script, with no internet connection, counts, computes rates, and hides any count from 1 to 10.</li>
+      <li class="private"><span class="where">Semper Liberi staff</span><b>3. Review and send</b>Staff open about a dozen small tables. No row describes a person. They send only that folder.</li>
+      <li><span class="where">Public</span><b>4. Dashboard</b>The build turns the tables into this page. Funders see totals and rates, never records.</li>
+    </ol>
+    <div class="twocol">
+      <div class="panel"><h3>Suppression rules applied to every table</h3><ul>
+        <li>No count from 1 to 10 is published. Zero may be shown. This is the <a href="https://www.hhs.gov/guidance/document/cms-cell-suppression-policy">CMS cell-size rule</a>.</li>
+        <li>A rate is hidden when its numerator, or the people it leaves out, number 1 to 10, or when it rests on fewer than 11 people.</li>
+        <li>When a table shows totals and one cell is hidden, a second cell is hidden too, so nobody can recover the first by subtraction.</li>
+        <li>Dates are reduced to month or quarter. Age is reduced to 10-year bands.</li>
+        <li>The script checks its own output and refuses to write if a small count survives.</li></ul></div>
+      <div class="panel"><h3>Before real data flows</h3><ol>
+        <li>Counsel confirms whether Semper Liberi records fall under HIPAA, <a href="https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2">42 CFR Part 2</a>, or both. Records received from a Part 2 treatment program can carry Part 2 limits either way.</li>
+        <li>Aggregates are checked against the <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html">HIPAA de-identification standard</a>, which the 2024 Part 2 rule adopts.</li>
+        <li>A short agreement with the funder sets what gets published and how often.</li>
+        <li>If anyone outside Semper Liberi ever needs record-level data, sign a BAA or qualified service organization agreement first. This design avoids that need.</li>
+        <li>Review Behave Health's terms on how the vendor may use customer data.</li></ol></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dl-h">
+    <div class="sec-head">
+      <p class="eyebrow">Downloads</p>
+      <h2 id="dl-h">Every table on this page</h2>
+      <p>The same aggregate files the script produces. A grant report can cite them directly.</p>
+    </div>
+    <div class="panel"><ul id="downloads" class="dl"></ul></div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <div><h3>About</h3><p>A demonstration dashboard for Semper Liberi's Recovery Village in Berkeley County, West Virginia, built in the style of the <a href="https://joshuaingber.github.io/wv-real-estate-report/">West Virginia Real Estate Report</a>. Not affiliated with or endorsed by Behave Health.</p></div>
+      <div><h3>Data</h3><ul>
+        <li>Resident records: <strong>synthetic</strong>, generated by <code>synthetic/generate_residents.py</code></li>
+        <li><a href="https://data.cdc.gov/NCHS/VSRR-Provisional-County-Level-Drug-Overdose-Death-Counts/gb4e-yj24">CDC NCHS VSRR county</a> and <a href="https://data.cdc.gov/NCHS/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a">state</a> overdose counts</li>
+        <li><a href="https://www.census.gov/programs-surveys/popest.html">Census population estimates</a>, Vintage 2025</li></ul></div>
+      <div><h3>Method</h3><p>Code and suppression rules are open at <a href="https://github.com/joshuaingber/semper-liberi-recovery-dashboard">GitHub</a>. Hidden values are shown as hidden, never filled. Accessibility target: WCAG 2.1 AA.</p></div>
+    </div>
+  </footer>
+</main>

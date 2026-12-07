@@ -1,0 +1,36 @@
+name: Refresh public context data
+
+# Monthly: pull the latest CDC overdose counts and Census population, rebuild,
+# check accessibility, and commit. Resident tables are not touched: they come
+# only from pipeline/out/, which the provider produces offline.
+
+on:
+  schedule:
+    - cron: '0 7 5 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch context and build
+        run: |
+          python -m data.fetch_context
+          python build.py
+          python -m unittest pipeline.test_suppression
+      - name: Accessibility check
+        run: npm install && npm run a11y
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: 'Refresh CDC and Census context data'
+          file_pattern: 'docs/** data/cache/context.json'

@@ -1,0 +1,7 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Employed, among residents still in the village at each point. 'S' = suppressed (1-10 people, or would reveal such a count).
+point,pct_employed,residents
+Intake,21.7,448
+Day 30,38.8,317
+Day 90,60.8,250
+Day 180,80.2,172

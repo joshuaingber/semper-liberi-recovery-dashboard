@@ -1,0 +1,30 @@
+# SYNTHETIC DATA - demonstration only, not Semper Liberi results
+# Drug screens by quarter. 'S' = suppressed (1-10 people, or would reveal such a count).
+quarter,screens,pct_negative
+2020 Q2,26,S
+2020 Q3,107,S
+2020 Q4,95,S
+2021 Q1,100,S
+2021 Q2,178,S
+2021 Q3,197,S
+2021 Q4,190,S
+2022 Q1,218,S
+2022 Q2,285,S
+2022 Q3,307,95.8
+2022 Q4,298,96.0
+2023 Q1,285,S
+2023 Q2,342,93.9
+2023 Q3,398,96.2
+2023 Q4,403,95.0
+2024 Q1,374,92.5
+2024 Q2,420,95.7
+2024 Q3,492,96.3
+2024 Q4,488,96.7
+2025 Q1,487,94.5
+2025 Q2,493,96.3
+2025 Q3,501,96.2
+2025 Q4,581,95.7
+2026 Q1,569,95.3
+2026 Q2,604,96.2
+2026 Q3,580,96.2
+2026 Q4,368,94.0
